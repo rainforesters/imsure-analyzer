@@ -1,0 +1,211 @@
+{
+  "app": {
+    "title": "Data Flow Relation Graph"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "reset": "Reset",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "noData": "No data",
+    "search": "Search",
+    "clear": "Clear",
+    "total": "Total",
+    "visible": "Visible"
+  },
+  "panels": {
+    "filter": "Filter",
+    "detail": "Detail",
+    "search": "Search",
+    "stats": "Stats",
+    "files": "Files",
+    "graph": "Graph"
+  },
+  "graph": {
+    "resetLayout": "Reset Layout",
+    "exportImage": "Export Image",
+    "play": "Play",
+    "pause": "Pause",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit Fullscreen",
+    "noData": "No graph data"
+  },
+  "filter": {
+    "typeFilter": "Type Filter",
+    "relationFilter": "Relation Filter",
+    "struct": "Struct",
+    "decorated": "Decorated",
+    "exported": "Exported",
+    "topLevel": "Top Level",
+    "anonymous": "Anonymous",
+    "decoratedReference": "Decorated Reference",
+    "fieldReference": "Field Reference",
+    "dataFlowToType": "Data Flow (to Type)",
+    "dataFlowToField": "Data Flow (to Field)",
+    "leafEdges": "Leaf Edges",
+    "hideNonLeafEdges": "Hide Non-Leaf Edges",
+    "leafDesc": "Data flow endpoint, no downstream dependencies",
+    "nonLeafDesc": "Data flow edges with downstream dependencies",
+    "resetFilters": "Reset Filters",
+    "visibleTotal": "Visible/Total",
+    "visibleDrawableTotal": "Visible/Drawable/Total",
+    "drawableTotal": "Drawable/Total"
+  },
+  "stats": {
+    "overview": "Overview",
+    "typeStats": "Type Statistics",
+    "relationStats": "Relation Statistics",
+    "ruleStats": "Rule Statistics",
+    "fieldStats": "Field Statistics",
+    "totalTypes": "Total Types",
+    "totalFields": "Total Fields",
+    "totalEdges": "Total Relations",
+    "totalRules": "Total Rules",
+    "struct": "Struct",
+    "decorated": "Decorated",
+    "exported": "Exported",
+    "topLevel": "Top Level",
+    "anonymous": "Anonymous",
+    "decoratedReference": "Decorated Reference",
+    "fieldReference": "Field Reference",
+    "dataFlowToType": "Data Flow (to Type)",
+    "dataFlowToField": "Data Flow (to Field)",
+    "leafEdges": "Leaf Edges",
+    "nonLeafEdges": "Non-Leaf Edges",
+    "avgFieldsPerType": "Avg Fields/Type",
+    "maxFields": "Max Fields",
+    "fromType": "from",
+    "observedFields": "Observed Fields",
+    "assignedFields": "Assigned Fields",
+    "avgObservedPerRule": "Avg Observed/Rule",
+    "avgAssignedPerRule": "Avg Assigned/Rule"
+  },
+  "detail": {
+    "empty": "Click on node, field or edge to view details",
+    "id": "ID",
+    "location": "Location",
+    "fieldCount": "Fields",
+    "ruleCount": "Rules",
+    "description": "Description",
+    "outboundEdges": "Outbound",
+    "inboundEdges": "Inbound",
+    "fields": "Fields",
+    "relatedRules": "Related Rules",
+    "metaSymbols": "Meta Symbols",
+    "source": "Source",
+    "target": "Target",
+    "typeKind": {
+      "struct": "Struct",
+      "decorated": "Decorated"
+    },
+    "edgeType": {
+      "name": {
+        "decoratedReference": "Decorated Reference",
+        "fieldReference": "Field Reference",
+        "fieldToType": "Data Flow",
+        "fieldToField": "Data Flow"
+      },
+      "tag": {
+        "decoratedReference": "Decorated",
+        "fieldReference": "Reference",
+        "fieldToType": "Data Flow",
+        "fieldToField": "Data Flow"
+      }
+    },
+    "highlightMenu": {
+      "self": "Highlight Self Only",
+      "selfWithEdges": "Highlight Self & All Edges",
+      "full": "Highlight Self, All Edges & Related Nodes",
+      "fullWithDataflow": "Highlight Self, Data Flow Edges & Related Nodes"
+    },
+    "belongsToType": "Belongs to Type",
+    "fieldType": "Field Type",
+    "label": "Label",
+    "sameType": "Same Type",
+    "exported": "Exported",
+    "anonymous": "Anonymous",
+    "topLevel": "Top Level",
+    "field": "Field",
+    "leafEdges": "Leaf Edges"
+  },
+  "search": {
+    "placeholder": {
+      "type": "Search type name...",
+      "field": "Search field name...",
+      "rule": "Search rule name...",
+      "file": "Search file name..."
+    },
+    "type": "Type",
+    "field": "Field",
+    "rule": "Rule",
+    "file": "File",
+    "results": "results",
+    "searching": "Searching...",
+    "noResults": "No {type} found",
+    "inputKeyword": "Enter keyword to search"
+  },
+  "files": {
+    "files": "files",
+    "clearSelection": "Clear ({count})",
+    "noData": "No file data"
+  },
+  "startup": {
+    "title": "Data Flow Relation Graph",
+    "subtitle": "Visualize data flow, dependencies, and impact relationships in your codebase",
+    "importTitle": "Import Data",
+    "importDesc": "Import JSON / YAML analysis result",
+    "dragText": "Drag and drop file here",
+    "dragHint": "Supports JSON / YAML, or click to select",
+    "selectFile": "Select File",
+    "examplesTitle": "Examples",
+    "examplesDesc": "Click to load examples and explore features",
+    "viewSource": "View Source",
+    "viewDemo": "View Demo",
+    "feature1": "Type Visualization",
+    "feature1Desc": "Clear display of type references and dependencies",
+    "feature2": "Data Flow Tracking",
+    "feature2Desc": "Track field assignments and data flow paths",
+    "feature3": "Impact Analysis",
+    "feature3Desc": "Analyze the impact scope of field changes",
+    "feature4": "Real-time Interaction",
+    "feature4Desc": "Drag, zoom, highlight and rich interactions",
+    "feature5": "Multi-dimension Filter",
+    "feature5Desc": "Filter nodes by type, relationship and more",
+    "feature6": "Full-text Search",
+    "feature6Desc": "Quickly locate types, fields and rules",
+    "cliTitle": "Quick Start",
+    "cliDesc": "Clone → Install → Analyze, then drag the file above",
+    "copy": "Copy",
+    "copySuccess": "Copied to clipboard",
+    "copyFailed": "Copy failed, please copy manually",
+    "loadSuccess": "Data loaded successfully",
+    "loadError": "Failed to load data, please check format",
+    "invalidFormat": "Invalid data format, AnalysisResult required",
+    "invalidFileType": "Please select a JSON or YAML file",
+    "noFile": "Please drag or click to select a file",
+    "fileReadError": "Failed to read file"
+  },
+  "examples": {
+    "ecommerce": {
+      "name": "E-commerce Example",
+      "description": "Shopping cart, product, SKU and other e-commerce business models"
+    },
+    "fsm": {
+      "name": "State Machine Example",
+      "description": "State machine type dependencies and data flow example"
+    },
+    "order": {
+      "name": "Place Order Example",
+      "description": "Order address, express, freight and other business models"
+    },
+    "circular": {
+      "name": "Circular Dependency Example",
+      "description": "Example of A and B types referencing each other"
+    }
+  }
+}

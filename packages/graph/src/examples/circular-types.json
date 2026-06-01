@@ -1,0 +1,128 @@
+{
+  "typedef": {
+    "typeDefinitions": {
+      "src/A.ts:4:18:A": {
+        "id": "src/A.ts:4:18:A",
+        "name": "A",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/A.def.ts",
+          "startLine": 7,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 17
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "a",
+            "typeId": "src/A.ts:4:18:A",
+            "location": {
+              "filePath": "src/A.def.ts",
+              "startLine": 8,
+              "startColumn": 5,
+              "endLine": 8,
+              "endColumn": 11
+            }
+          },
+          {
+            "name": "b",
+            "typeId": "src/B.ts:4:18:B",
+            "location": {
+              "filePath": "src/A.def.ts",
+              "startLine": 9,
+              "startColumn": 5,
+              "endLine": 9,
+              "endColumn": 11
+            }
+          }
+        ]
+      },
+      "src/B.ts:4:18:B": {
+        "id": "src/B.ts:4:18:B",
+        "name": "B",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/B.def.ts",
+          "startLine": 7,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 17
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "a",
+            "typeId": "src/A.ts:4:18:A",
+            "location": {
+              "filePath": "src/B.def.ts",
+              "startLine": 8,
+              "startColumn": 5,
+              "endLine": 8,
+              "endColumn": 11
+            }
+          },
+          {
+            "name": "b",
+            "typeId": "src/B.ts:4:18:B",
+            "location": {
+              "filePath": "src/B.def.ts",
+              "startLine": 9,
+              "startColumn": 5,
+              "endLine": 9,
+              "endColumn": 11
+            }
+          }
+        ]
+      }
+    },
+    "typeDependencies": {
+      "src/A.ts:4:18:A": ["src/A.ts:4:18:A", "src/B.ts:4:18:B"],
+      "src/B.ts:4:18:B": ["src/A.ts:4:18:A", "src/B.ts:4:18:B"]
+    },
+    "typeRegistry": {
+      "src/A.ts:4:18:A": {
+        "id": "src/A.ts:4:18:A",
+        "name": "A",
+        "source": "local",
+        "location": {
+          "filePath": "src/A.def.ts",
+          "startLine": 7,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 17
+        }
+      },
+      "src/B.ts:4:18:B": {
+        "id": "src/B.ts:4:18:B",
+        "name": "B",
+        "source": "local",
+        "location": {
+          "filePath": "src/B.def.ts",
+          "startLine": 7,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 17
+        }
+      }
+    },
+    "fileToTypes": {
+      "src/A.def.ts": ["src/A.ts:4:18:A"],
+      "src/A.ts": ["src/A.ts:4:18:A"],
+      "src/B.def.ts": ["src/B.ts:4:18:B"],
+      "src/B.ts": ["src/B.ts:4:18:B"]
+    }
+  },
+  "ruledef": {
+    "ruleDefinitions": {},
+    "fieldDependencies": [],
+    "typeToRules": {},
+    "fileToRules": {}
+  },
+  "meta": {
+    "version": "1.0.0",
+    "sourceFiles": ["src/A.def.ts", "src/A.ts", "src/B.def.ts", "src/B.ts"]
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "typedef": {
+    "typeDefinitions": {
+      "src/PlaceOrderPage.ts:4:15:Order": {
+        "id": "src/PlaceOrderPage.ts:4:15:Order",
+        "name": "Order",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 4,
+          "startColumn": 15,
+          "endLine": 12,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "address",
+            "typeId": "src/PlaceOrderPage.ts:5:12:@anonymous",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 7,
+              "endColumn": 5
+            }
+          },
+          {
+            "name": "express",
+            "typeId": "src/PlaceOrderPage.ts:8:12:@anonymous",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 8,
+              "startColumn": 3,
+              "endLine": 10,
+              "endColumn": 5
+            }
+          },
+          {
+            "name": "freight",
+            "typeId": "src/common-types.ts:3:22:money",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 11,
+              "startColumn": 3,
+              "endLine": 11,
+              "endColumn": 17
+            }
+          }
+        ]
+      },
+      "src/PlaceOrderPage.ts:5:12:@anonymous": {
+        "id": "src/PlaceOrderPage.ts:5:12:@anonymous",
+        "name": "Order/address",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 5,
+          "startColumn": 12,
+          "endLine": 7,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 6,
+              "startColumn": 5,
+              "endLine": 6,
+              "endColumn": 15
+            }
+          }
+        ],
+        "parentTypeId": "src/PlaceOrderPage.ts:4:15:Order"
+      },
+      "src/PlaceOrderPage.ts:8:12:@anonymous": {
+        "id": "src/PlaceOrderPage.ts:8:12:@anonymous",
+        "name": "Order/express",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 8,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "fields": [
+          {
+            "name": "code",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 9,
+              "startColumn": 5,
+              "endLine": 9,
+              "endColumn": 17
+            }
+          }
+        ],
+        "parentTypeId": "src/PlaceOrderPage.ts:4:15:Order"
+      },
+      "src/PlaceOrderPage.ts:14:24:PlaceOrderPage": {
+        "id": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "name": "PlaceOrderPage",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 14,
+          "startColumn": 24,
+          "endLine": 16,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "order",
+            "typeId": "src/PlaceOrderPage.ts:4:15:Order",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 15,
+              "startColumn": 3,
+              "endLine": 15,
+              "endColumn": 15
+            }
+          }
+        ]
+      },
+      "src/common-types.ts:3:22:money": {
+        "id": "src/common-types.ts:3:22:money",
+        "name": "money",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/common-types.ts",
+          "startLine": 3,
+          "startColumn": 22,
+          "endLine": 10,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:string",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/common-types.ts",
+              "startLine": 4,
+              "startColumn": 3,
+              "endLine": 4,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/common-types.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 5,
+              "endColumn": 25
+            }
+          },
+          {
+            "name": "@adjust",
+            "location": {
+              "filePath": "src/common-types.ts",
+              "startLine": 6,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 4
+            }
+          }
+        ]
+      }
+    },
+    "typeDependencies": {
+      "src/PlaceOrderPage.ts:4:15:Order": [
+        "src/PlaceOrderPage.ts:5:12:@anonymous",
+        "src/PlaceOrderPage.ts:8:12:@anonymous",
+        "src/common-types.ts:3:22:money"
+      ],
+      "src/PlaceOrderPage.ts:5:12:@anonymous": ["imsure:0:0:string"],
+      "src/PlaceOrderPage.ts:8:12:@anonymous": ["imsure:0:0:string"],
+      "src/PlaceOrderPage.ts:14:24:PlaceOrderPage": ["src/PlaceOrderPage.ts:4:15:Order"],
+      "src/common-types.ts:3:22:money": ["imsure:0:0:string"]
+    },
+    "typeRegistry": {
+      "src/PlaceOrderPage.ts:4:15:Order": {
+        "id": "src/PlaceOrderPage.ts:4:15:Order",
+        "name": "Order",
+        "source": "local",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 4,
+          "startColumn": 15,
+          "endLine": 12,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:string": {
+        "id": "imsure:0:0:string",
+        "name": "string",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "string"
+        }
+      },
+      "src/PlaceOrderPage.ts:5:12:@anonymous": {
+        "id": "src/PlaceOrderPage.ts:5:12:@anonymous",
+        "name": "Order/address",
+        "source": "local",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 5,
+          "startColumn": 12,
+          "endLine": 7,
+          "endColumn": 5
+        }
+      },
+      "src/PlaceOrderPage.ts:8:12:@anonymous": {
+        "id": "src/PlaceOrderPage.ts:8:12:@anonymous",
+        "name": "Order/express",
+        "source": "local",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 8,
+          "startColumn": 12,
+          "endLine": 10,
+          "endColumn": 5
+        }
+      },
+      "src/PlaceOrderPage.ts:14:24:PlaceOrderPage": {
+        "id": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "name": "PlaceOrderPage",
+        "source": "local",
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 14,
+          "startColumn": 24,
+          "endLine": 16,
+          "endColumn": 3
+        }
+      },
+      "src/common-types.ts:3:22:money": {
+        "id": "src/common-types.ts:3:22:money",
+        "name": "money",
+        "source": "local",
+        "location": {
+          "filePath": "src/common-types.ts",
+          "startLine": 3,
+          "startColumn": 22,
+          "endLine": 10,
+          "endColumn": 3
+        }
+      }
+    },
+    "fileToTypes": {
+      "src/PlaceOrderPage.ts": [
+        "src/PlaceOrderPage.ts:4:15:Order",
+        "src/PlaceOrderPage.ts:5:12:@anonymous",
+        "src/PlaceOrderPage.ts:8:12:@anonymous",
+        "src/PlaceOrderPage.ts:14:24:PlaceOrderPage"
+      ],
+      "src/common-types.ts": ["src/common-types.ts:3:22:money"]
+    }
+  },
+  "ruledef": {
+    "ruleDefinitions": {
+      "src/PlaceOrderPage.ts:18:1:calcFreight": {
+        "id": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "name": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+          "children": [
+            {
+              "fullPath": "order",
+              "name": "order",
+              "typeId": "src/PlaceOrderPage.ts:4:15:Order",
+              "children": [
+                {
+                  "fullPath": "order.address",
+                  "name": "address",
+                  "typeId": "src/PlaceOrderPage.ts:5:12:@anonymous",
+                  "children": [
+                    {
+                      "fullPath": "order.address.id",
+                      "name": "id",
+                      "typeId": "imsure:0:0:string",
+                      "location": {
+                        "filePath": "src/PlaceOrderPage.ts",
+                        "startLine": 26,
+                        "startColumn": 13,
+                        "endLine": 26,
+                        "endColumn": 17
+                      }
+                    }
+                  ],
+                  "location": {
+                    "filePath": "src/PlaceOrderPage.ts",
+                    "startLine": 25,
+                    "startColumn": 16,
+                    "endLine": 27,
+                    "endColumn": 8
+                  }
+                },
+                {
+                  "fullPath": "order.express",
+                  "name": "express",
+                  "typeId": "src/PlaceOrderPage.ts:8:12:@anonymous",
+                  "children": [
+                    {
+                      "fullPath": "order.express.code",
+                      "name": "code",
+                      "typeId": "imsure:0:0:string",
+                      "location": {
+                        "filePath": "src/PlaceOrderPage.ts",
+                        "startLine": 29,
+                        "startColumn": 15,
+                        "endLine": 29,
+                        "endColumn": 19
+                      }
+                    }
+                  ],
+                  "location": {
+                    "filePath": "src/PlaceOrderPage.ts",
+                    "startLine": 28,
+                    "startColumn": 16,
+                    "endLine": 30,
+                    "endColumn": 8
+                  }
+                }
+              ],
+              "metaSymbols": [
+                {
+                  "name": "@or",
+                  "location": {
+                    "filePath": "src/PlaceOrderPage.ts",
+                    "startLine": 24,
+                    "startColumn": 7,
+                    "endLine": 24,
+                    "endColumn": 18
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/PlaceOrderPage.ts",
+                "startLine": 23,
+                "startColumn": 12,
+                "endLine": 31,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/PlaceOrderPage.ts",
+            "startLine": 21,
+            "startColumn": 3,
+            "endLine": 32,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "order.freight",
+            "fieldPathNodes": [
+              {
+                "name": "order",
+                "typeId": "src/PlaceOrderPage.ts:4:15:Order"
+              },
+              {
+                "name": "freight",
+                "typeId": "src/common-types.ts:3:22:money"
+              }
+            ],
+            "typeId": "src/common-types.ts:3:22:money",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 34,
+              "startColumn": 5,
+              "endLine": 37,
+              "endColumn": 7
+            },
+            "assignmentType": "asyncCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/PlaceOrderPage.ts",
+          "startLine": 18,
+          "startColumn": 1,
+          "endLine": 39,
+          "endColumn": 2
+        }
+      }
+    },
+    "fieldDependencies": [
+      {
+        "observedField": "order",
+        "affectedField": "order.freight",
+        "ruleId": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "ruleName": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage",
+        "metaSymbols": [
+          {
+            "name": "@or",
+            "location": {
+              "filePath": "src/PlaceOrderPage.ts",
+              "startLine": 24,
+              "startColumn": 7,
+              "endLine": 24,
+              "endColumn": 18
+            }
+          }
+        ]
+      },
+      {
+        "observedField": "order.address",
+        "affectedField": "order.freight",
+        "ruleId": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "ruleName": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage"
+      },
+      {
+        "observedField": "order.address.id",
+        "affectedField": "order.freight",
+        "ruleId": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "ruleName": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "order.express",
+        "affectedField": "order.freight",
+        "ruleId": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "ruleName": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage"
+      },
+      {
+        "observedField": "order.express.code",
+        "affectedField": "order.freight",
+        "ruleId": "src/PlaceOrderPage.ts:18:1:calcFreight",
+        "ruleName": "calcFreight",
+        "targetTypeId": "src/PlaceOrderPage.ts:14:24:PlaceOrderPage",
+        "targetTypeName": "PlaceOrderPage",
+        "observedFieldIsLeaf": true
+      }
+    ],
+    "typeToRules": {
+      "src/PlaceOrderPage.ts:14:24:PlaceOrderPage": ["src/PlaceOrderPage.ts:18:1:calcFreight"]
+    },
+    "fileToRules": {
+      "src/PlaceOrderPage.ts": ["src/PlaceOrderPage.ts:18:1:calcFreight"]
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "sourceFiles": ["src/PlaceOrderPage.ts", "src/common-types.ts"]
+  }
+}

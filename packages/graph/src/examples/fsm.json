@@ -1,0 +1,450 @@
+{
+  "typedef": {
+    "typeDefinitions": {
+      "src/State.ts:4:15:State": {
+        "id": "src/State.ts:4:15:State",
+        "name": "State",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/State.ts",
+          "startLine": 4,
+          "startColumn": 15,
+          "endLine": 12,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "A",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 5,
+              "startColumn": 5,
+              "endLine": 5,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "B",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 6,
+              "startColumn": 5,
+              "endLine": 6,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "C",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 7,
+              "startColumn": 5,
+              "endLine": 7,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "D",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 8,
+              "startColumn": 5,
+              "endLine": 8,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "E",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 9,
+              "startColumn": 5,
+              "endLine": 9,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "X",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 10,
+              "startColumn": 5,
+              "endLine": 10,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "Y",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 11,
+              "startColumn": 5,
+              "endLine": 11,
+              "endColumn": 13
+            }
+          }
+        ]
+      }
+    },
+    "typeDependencies": {
+      "src/State.ts:4:15:State": ["imsure:0:0:int32"]
+    },
+    "typeRegistry": {
+      "imsure:0:0:int32": {
+        "id": "imsure:0:0:int32",
+        "name": "int32",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "int32"
+        }
+      },
+      "src/State.ts:4:15:State": {
+        "id": "src/State.ts:4:15:State",
+        "name": "State",
+        "source": "local",
+        "location": {
+          "filePath": "src/State.ts",
+          "startLine": 4,
+          "startColumn": 15,
+          "endLine": 12,
+          "endColumn": 3
+        }
+      }
+    },
+    "fileToTypes": {
+      "src/State.ts": ["src/State.ts:4:15:State"]
+    }
+  },
+  "ruledef": {
+    "ruleDefinitions": {
+      "src/State.ts:14:1:A": {
+        "id": "src/State.ts:14:1:A",
+        "name": "A",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/State.ts:4:15:State",
+          "children": [
+            {
+              "fullPath": "X",
+              "name": "X",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 14,
+                "startColumn": 39,
+                "endLine": 14,
+                "endColumn": 43
+              }
+            },
+            {
+              "fullPath": "Y",
+              "name": "Y",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 14,
+                "startColumn": 48,
+                "endLine": 14,
+                "endColumn": 52
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 14,
+                "startColumn": 23,
+                "endLine": 14,
+                "endColumn": 34
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/State.ts",
+            "startLine": 14,
+            "startColumn": 21,
+            "endLine": 14,
+            "endColumn": 54
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "A",
+            "fieldPathNodes": [
+              {
+                "name": "A",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 15,
+              "startColumn": 5,
+              "endLine": 15,
+              "endColumn": 29
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/State.ts",
+          "startLine": 14,
+          "startColumn": 1,
+          "endLine": 16,
+          "endColumn": 3
+        }
+      },
+      "src/State.ts:18:1:Y": {
+        "id": "src/State.ts:18:1:Y",
+        "name": "Y",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/State.ts:4:15:State",
+          "children": [
+            {
+              "fullPath": "D",
+              "name": "D",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 18,
+                "startColumn": 39,
+                "endLine": 18,
+                "endColumn": 43
+              }
+            },
+            {
+              "fullPath": "E",
+              "name": "E",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 18,
+                "startColumn": 48,
+                "endLine": 18,
+                "endColumn": 52
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 18,
+                "startColumn": 23,
+                "endLine": 18,
+                "endColumn": 34
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/State.ts",
+            "startLine": 18,
+            "startColumn": 21,
+            "endLine": 18,
+            "endColumn": 54
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "Y",
+            "fieldPathNodes": [
+              {
+                "name": "Y",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 19,
+              "startColumn": 5,
+              "endLine": 19,
+              "endColumn": 29
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/State.ts",
+          "startLine": 18,
+          "startColumn": 1,
+          "endLine": 20,
+          "endColumn": 3
+        }
+      },
+      "src/State.ts:22:1:X": {
+        "id": "src/State.ts:22:1:X",
+        "name": "X",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/State.ts:4:15:State",
+          "children": [
+            {
+              "fullPath": "B",
+              "name": "B",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 22,
+                "startColumn": 39,
+                "endLine": 22,
+                "endColumn": 43
+              }
+            },
+            {
+              "fullPath": "C",
+              "name": "C",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 22,
+                "startColumn": 48,
+                "endLine": 22,
+                "endColumn": 52
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/State.ts",
+                "startLine": 22,
+                "startColumn": 23,
+                "endLine": 22,
+                "endColumn": 34
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/State.ts",
+            "startLine": 22,
+            "startColumn": 21,
+            "endLine": 22,
+            "endColumn": 54
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "X",
+            "fieldPathNodes": [
+              {
+                "name": "X",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/State.ts",
+              "startLine": 23,
+              "startColumn": 5,
+              "endLine": 23,
+              "endColumn": 29
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/State.ts",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 24,
+          "endColumn": 3
+        }
+      }
+    },
+    "fieldDependencies": [
+      {
+        "observedField": "X",
+        "affectedField": "A",
+        "ruleId": "src/State.ts:14:1:A",
+        "ruleName": "A",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "Y",
+        "affectedField": "A",
+        "ruleId": "src/State.ts:14:1:A",
+        "ruleName": "A",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "D",
+        "affectedField": "Y",
+        "ruleId": "src/State.ts:18:1:Y",
+        "ruleName": "Y",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "E",
+        "affectedField": "Y",
+        "ruleId": "src/State.ts:18:1:Y",
+        "ruleName": "Y",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "B",
+        "affectedField": "X",
+        "ruleId": "src/State.ts:22:1:X",
+        "ruleName": "X",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "C",
+        "affectedField": "X",
+        "ruleId": "src/State.ts:22:1:X",
+        "ruleName": "X",
+        "targetTypeId": "src/State.ts:4:15:State",
+        "targetTypeName": "State",
+        "observedFieldIsLeaf": true
+      }
+    ],
+    "typeToRules": {
+      "src/State.ts:4:15:State": [
+        "src/State.ts:14:1:A",
+        "src/State.ts:18:1:Y",
+        "src/State.ts:22:1:X"
+      ]
+    },
+    "fileToRules": {
+      "src/State.ts": ["src/State.ts:14:1:A", "src/State.ts:18:1:Y", "src/State.ts:22:1:X"]
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "sourceFiles": ["src/State.ts"]
+  }
+}

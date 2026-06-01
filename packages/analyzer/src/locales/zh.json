@@ -1,0 +1,133 @@
+{
+  "cli": {
+    "name": "ast-analyzer",
+    "description": "TypeScript AST 分析工具 - 分析 typedef 和 ruledef 定义",
+    "version": {
+      "message": "ast-analyzer v{{version}}"
+    },
+    "options": {
+      "debug": "启用调试模式",
+      "verbose": "输出详细日志",
+      "silent": "静默模式，不输出任何日志",
+      "locale": "设置语言 (zh/en)"
+    },
+    "commands": {
+      "analyze": {
+        "description": "分析源代码文件或目录",
+        "args": {
+          "paths": "要分析的源文件或目录路径"
+        },
+        "options": {
+          "format": "输出格式 (json, yaml)",
+          "output": "输出文件路径",
+          "pretty": "美化输出",
+          "analyzeOnly": "仅分析不导出",
+          "skipExternalTypes": "跳过外部类型解析",
+          "exclude": "排除的文件模式",
+          "noCacheAst": "禁用 AST 缓存",
+          "watch": "监视文件变化",
+          "watchInterval": "监视间隔（毫秒）",
+          "noIncludeProjectRoot": "不在分析结果中包含 projectRoot 字段",
+          "projectRoot": "项目根目录",
+          "tsconfig": "tsconfig.json 文件路径",
+          "noAutoFindTsconfig": "禁用自动查找 tsconfig",
+          "baseUrl": "基础 URL 路径",
+          "paths": "路径别名配置（JSON 字符串或文件路径）",
+          "pathAlias": "自定义路径别名，格式：alias:path,alias2:path2"
+        }
+      },
+      "stats": {
+        "description": "显示分析统计信息",
+        "args": {
+          "path": "分析结果文件路径"
+        }
+      },
+      "version": {
+        "description": "显示版本信息"
+      },
+      "help": {
+        "description": "显示帮助信息"
+      }
+    },
+    "messages": {
+      "startingAnalysis": "开始分析 {{count}} 个路径...",
+      "analysisComplete": "分析完成",
+      "projectRoot": "项目根目录: {{path}}",
+      "usingPathAliases": "使用路径别名: {{count}} 个",
+      "resultExported": "结果已导出到: {{path}}",
+      "watchModeEnter": "进入监视模式，按 Ctrl+C 退出...",
+      "watchModeStop": "监视模式已停止",
+      "fileChanged": "检测到文件变化，重新分析...",
+      "analysisFailed": "分析失败: {{error}}",
+      "watchingFiles": "监视 {{count}} 个文件..."
+    },
+    "logger": {
+      "fromTsconfigBaseUrl": "从 tsconfig 获取 baseUrl: {{url}}",
+      "fromTsconfigPaths": "从 tsconfig 获取路径别名: {{paths}}",
+      "fromCommandLineBaseUrl": "命令行指定 baseUrl: {{url}}",
+      "fromCommandLinePaths": "从命令行参数解析路径别名",
+      "fromCommandLinePathAlias": "从命令行参数解析路径别名映射: {{aliases}}",
+      "fromFilePaths": "从文件加载路径别名: {{path}}"
+    },
+    "errors": {
+      "unsupportedFormat": "不支持的文件格式，请使用 .json 或 .yaml/.yml 文件",
+      "tsconfigLoadFailed": "无法加载 tsconfig: {{error}}",
+      "pathNotExist": "路径不存在: {{path}}",
+      "pathAliasParseFailed": "无法解析路径别名选项: {{option}}",
+      "pathAliasFileFailed": "处理路径别名失败: {{error}}",
+      "statsReadFailed": "读取统计信息失败: {{error}}",
+      "cliRunFailed": "CLI 运行失败: {{error}}",
+      "watchError": "监视错误: {{error}}",
+      "errorLabel": "错误:",
+      "stackTraceLabel": "堆栈跟踪:"
+    },
+    "warnings": {
+      "exportStatsMismatch": "导出统计不一致: 实际 {{actual}} vs 预期 {{expected}}",
+      "categoryStatsMismatch": "分类统计不一致: {{total}} vs {{count}}"
+    },
+    "stats": {
+      "title": "分析统计:",
+      "fileCount": "文件数量: {{count}}",
+      "typeCount": "类型定义: {{count}}",
+      "ruleCount": "规则定义: {{count}}",
+      "dependencyCount": "字段依赖: {{count}}",
+      "resultTitle": "分析结果统计:",
+      "basicInfo": "基本信息:",
+      "version": "版本: {{version}}",
+      "sourceFileCount": "源文件数量: {{count}}",
+      "typeDefinitions": "类型定义:",
+      "total": "总数: {{count}}",
+      "exportStats": "导出状态统计:",
+      "exported": "已导出: {{count}}",
+      "notExported": "未导出: {{count}}",
+      "levelStats": "层级统计:",
+      "topLevel": "顶层类型: {{count}}",
+      "nested": "嵌套类型: {{count}}",
+      "nonTopLevelNonNested": "非顶层非嵌套类型: {{count}}",
+      "topLevelStats": "顶层类型统计:",
+      "topLevelTotal": "顶层类型总数: {{count}}",
+      "topLevelExported": "顶层已导出: {{count}}",
+      "topLevelNotExported": "顶层未导出: {{count}}",
+      "exportRate": "顶层导出率: {{rate}}",
+      "summary": "总结:",
+      "exportableTypes": "可导出类型（顶层）: {{count}}",
+      "nonExportableTypes": "不可导出类型（嵌套+非顶层）: {{count}}",
+      "actualExported": "实际导出数量: {{count}}",
+      "actualExportRate": "实际导出率（基于可导出类型）: {{rate}}",
+      "ruleDefinitions": "规则定义:",
+      "assignmentStats": "赋值类型统计:",
+      "direct": "直接赋值",
+      "methodCall": "方法调用",
+      "asyncCall": "异步调用",
+      "fieldDependencies": "字段依赖: {{count}}",
+      "fileMapping": "文件映射:",
+      "filesWithTypes": "包含类型的文件: {{count}}",
+      "filesWithRules": "包含规则的文件: {{count}}"
+    },
+    "help": {
+      "hint": "提示:",
+      "useHelp": "使用 --help 查看帮助信息",
+      "useDebug": "使用 --debug 查看详细错误信息"
+    }
+  }
+}

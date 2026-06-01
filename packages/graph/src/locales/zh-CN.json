@@ -1,0 +1,211 @@
+{
+  "app": {
+    "title": "数据流关系图谱"
+  },
+  "theme": {
+    "light": "亮色",
+    "dark": "暗色"
+  },
+  "common": {
+    "ok": "确定",
+    "cancel": "取消",
+    "reset": "重置",
+    "confirm": "确认",
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "search": "搜索",
+    "clear": "清除",
+    "total": "总数",
+    "visible": "可见"
+  },
+  "panels": {
+    "filter": "过滤",
+    "detail": "详情",
+    "search": "搜索",
+    "stats": "统计",
+    "files": "文件",
+    "graph": "图谱"
+  },
+  "graph": {
+    "resetLayout": "重置布局",
+    "exportImage": "导出图片",
+    "play": "播放",
+    "pause": "暂停",
+    "fullscreen": "全屏",
+    "exitFullscreen": "退出全屏",
+    "noData": "暂无图谱数据"
+  },
+  "filter": {
+    "typeFilter": "类型过滤",
+    "relationFilter": "关系过滤",
+    "struct": "结构体",
+    "decorated": "修饰类型",
+    "exported": "导出类型",
+    "topLevel": "顶层类型",
+    "anonymous": "匿名类型",
+    "decoratedReference": "修饰关系",
+    "fieldReference": "字段引用",
+    "dataFlowToType": "数据流（到类型）",
+    "dataFlowToField": "数据流（到字段）",
+    "leafEdges": "叶子边",
+    "hideNonLeafEdges": "隐藏非叶子边",
+    "leafDesc": "数据流终点，无下游依赖",
+    "nonLeafDesc": "有下游依赖的数据流边",
+    "resetFilters": "重置过滤",
+    "visibleTotal": "可见/总数",
+    "visibleDrawableTotal": "可见/可绘制/总数",
+    "drawableTotal": "可绘制/总数"
+  },
+  "stats": {
+    "overview": "概览",
+    "typeStats": "类型统计",
+    "relationStats": "关系统计",
+    "ruleStats": "规则统计",
+    "fieldStats": "字段统计",
+    "totalTypes": "类型总数",
+    "totalFields": "字段总数",
+    "totalEdges": "关系总数",
+    "totalRules": "规则总数",
+    "struct": "结构体",
+    "decorated": "修饰类型",
+    "exported": "导出类型",
+    "topLevel": "顶层类型",
+    "anonymous": "匿名类型",
+    "decoratedReference": "修饰关系",
+    "fieldReference": "字段引用",
+    "dataFlowToType": "数据流（到类型）",
+    "dataFlowToField": "数据流（到字段）",
+    "leafEdges": "叶子边",
+    "nonLeafEdges": "非叶子边",
+    "avgFieldsPerType": "平均字段数/类型",
+    "maxFields": "最多字段数",
+    "fromType": "来自",
+    "observedFields": "观察字段总数",
+    "assignedFields": "赋值字段总数",
+    "avgObservedPerRule": "平均观察字段/规则",
+    "avgAssignedPerRule": "平均赋值字段/规则"
+  },
+  "detail": {
+    "empty": "点击图谱中的节点、字段或边查看详情",
+    "id": "ID",
+    "location": "位置",
+    "fieldCount": "字段数量",
+    "ruleCount": "规则数量",
+    "description": "描述",
+    "outboundEdges": "流出关系",
+    "inboundEdges": "流入关系",
+    "fields": "字段列表",
+    "relatedRules": "关联规则",
+    "metaSymbols": "元符号",
+    "source": "源节点",
+    "target": "目标节点",
+    "typeKind": {
+      "struct": "结构体",
+      "decorated": "修饰类型"
+    },
+    "edgeType": {
+      "name": {
+        "decoratedReference": "修饰关系",
+        "fieldReference": "字段引用",
+        "fieldToType": "数据流",
+        "fieldToField": "数据流"
+      },
+      "tag": {
+        "decoratedReference": "修饰",
+        "fieldReference": "引用",
+        "fieldToType": "数据流",
+        "fieldToField": "数据流"
+      }
+    },
+    "highlightMenu": {
+      "self": "仅高亮自身",
+      "selfWithEdges": "高亮自身及所有连线",
+      "full": "高亮自身、连线及关联节点",
+      "fullWithDataflow": "高亮自身、数据流连线及关联节点"
+    },
+    "belongsToType": "所属类型",
+    "fieldType": "字段类型",
+    "label": "标签",
+    "sameType": "同类型",
+    "exported": "导出类型",
+    "anonymous": "匿名类型",
+    "topLevel": "顶层类型",
+    "field": "字段",
+    "leafEdges": "叶子边"
+  },
+  "search": {
+    "placeholder": {
+      "type": "搜索类型名称...",
+      "field": "搜索字段名称...",
+      "rule": "搜索规则名称...",
+      "file": "搜索文件名..."
+    },
+    "type": "类型",
+    "field": "字段",
+    "rule": "规则",
+    "file": "文件",
+    "results": "个结果",
+    "searching": "搜索中...",
+    "noResults": "未找到匹配的{type}",
+    "inputKeyword": "输入关键词开始搜索"
+  },
+  "files": {
+    "files": "个文件",
+    "clearSelection": "清除选中 ({count})",
+    "noData": "暂无文件数据"
+  },
+  "startup": {
+    "title": "数据流关系图谱",
+    "subtitle": "可视化分析代码库中的数据流向和依赖、影响关系",
+    "importTitle": "导入数据",
+    "importDesc": "导入 JSON / YAML 格式的分析结果",
+    "dragText": "拖拽文件到此处",
+    "dragHint": "支持 JSON / YAML，或点击选择",
+    "selectFile": "选择文件",
+    "examplesTitle": "示例数据",
+    "examplesDesc": "点击加载示例，快速体验图谱功能",
+    "viewSource": "查看源码",
+    "viewDemo": "查看演示",
+    "feature1": "类型关系可视化",
+    "feature1Desc": "清晰展示类型之间的引用和依赖关系",
+    "feature2": "数据流追踪",
+    "feature2Desc": "追踪字段赋值和数据流向路径",
+    "feature3": "影响分析",
+    "feature3Desc": "分析字段变更的影响范围",
+    "feature4": "实时交互",
+    "feature4Desc": "拖拽、缩放、高亮等丰富交互",
+    "feature5": "多维过滤",
+    "feature5Desc": "按类型、关系等多维度筛选节点",
+    "feature6": "全文搜索",
+    "feature6Desc": "快速定位类型、字段和规则",
+    "cliTitle": "快速开始",
+    "cliDesc": "克隆项目 → 安装依赖 → 分析代码，生成文件后拖拽到上方",
+    "copy": "复制",
+    "copySuccess": "已复制到剪贴板",
+    "copyFailed": "复制失败，请手动复制",
+    "loadSuccess": "数据加载成功",
+    "loadError": "数据加载失败，请检查格式",
+    "invalidFormat": "无效的数据格式，需要 AnalysisResult 格式",
+    "invalidFileType": "请选择 JSON 或 YAML 文件",
+    "noFile": "请拖拽或点击选择文件",
+    "fileReadError": "文件读取失败"
+  },
+  "examples": {
+    "ecommerce": {
+      "name": "电商示例",
+      "description": "购物车、商品、SKU等电商业务模型"
+    },
+    "fsm": {
+      "name": "状态机示例",
+      "description": "状态机类型依赖和数据流示例"
+    },
+    "order": {
+      "name": "下单示例",
+      "description": "订单地址、快递、运费等业务模型"
+    },
+    "circular": {
+      "name": "循环依赖示例",
+      "description": "A和B类型相互引用示例"
+    }
+  }
+}

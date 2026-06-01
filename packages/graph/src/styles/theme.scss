@@ -1,0 +1,340 @@
+// ==================== 浅色主题（默认） ====================
+:root,
+[data-theme='light'] {
+  // 基础背景色 - 层次分明
+  --theme-bg-primary: #f0f2f5; // 最底层背景，稍深的灰色
+  --theme-bg-panel: #ffffff; // 面板白色，与背景形成对比
+  --theme-bg-secondary: #f5f7fa; // 卡片/列表项背景
+  --theme-bg-secondary-hover: #eef2f6; // hover 状态
+  --theme-bg-tertiary: #eaecf0; // 三级背景（图标等）
+
+  // 文本色
+  --theme-text-primary: #1f2937; // 主要文本，深灰色
+  --theme-text-secondary: #4b5563; // 次要文本
+  --theme-text-tertiary: #9ca3af; // 辅助文本
+
+  // 边框色
+  --theme-border-light: #e5e7eb;
+  --theme-border-base: #d1d5db;
+
+  // 高亮色
+  --theme-highlight: #3b82f6; // 更现代的主色调
+  --theme-search-highlight: #fef3c7; // 搜索高亮
+
+  // ==================== 边图标颜色 ====================
+  --theme-icon-edge-decorated-reference: #ef4444;
+  --theme-icon-edge-decorated-reference-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-decorated-reference) 12%,
+    transparent
+  );
+  --theme-icon-edge-field-reference: #06b6d4;
+  --theme-icon-edge-field-reference-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-reference) 12%,
+    transparent
+  );
+  --theme-icon-edge-field-to-type: #3b82f6;
+  --theme-icon-edge-field-to-type-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-to-type) 12%,
+    transparent
+  );
+  --theme-icon-edge-field-to-field: #f59e0b;
+  --theme-icon-edge-field-to-field-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-to-field) 12%,
+    transparent
+  );
+  --theme-icon-edge-default: #9ca3af;
+
+  // ==================== 通用图标颜色 ====================
+  --theme-icon-types-color: #3b82f6;
+  --theme-icon-types-bg: color-mix(in srgb, var(--theme-icon-types-color) 12%, transparent);
+  --theme-icon-edges-color: #ef4444;
+  --theme-icon-edges-bg: color-mix(in srgb, var(--theme-icon-edges-color) 12%, transparent);
+  --theme-icon-rules-color: #f59e0b;
+  --theme-icon-rules-bg: color-mix(in srgb, var(--theme-icon-rules-color) 12%, transparent);
+  --theme-icon-rule-observe-color: #f59e0b;
+  --theme-icon-rule-observe-bg: color-mix(
+    in srgb,
+    var(--theme-icon-rule-observe-color) 12%,
+    transparent
+  );
+  --theme-icon-rule-assign-color: #10b981;
+  --theme-icon-rule-assign-bg: color-mix(
+    in srgb,
+    var(--theme-icon-rule-assign-color) 12%,
+    transparent
+  );
+
+  // Struct 类型（蓝色系）
+  --theme-icon-struct-color: #3b82f6;
+  --theme-icon-struct-bg: color-mix(in srgb, var(--theme-icon-struct-color) 12%, transparent);
+
+  // Decorated 类型（紫色系）
+  --theme-icon-decorated-color: #8b5cf6;
+  --theme-icon-decorated-bg: color-mix(in srgb, var(--theme-icon-decorated-color) 12%, transparent);
+
+  // Exported（绿色系）
+  --theme-icon-exported-color: #10b981;
+  --theme-icon-exported-bg: color-mix(in srgb, var(--theme-icon-exported-color) 12%, transparent);
+
+  // Top Level（橙色系）
+  --theme-icon-top-level-color: #f59e0b;
+  --theme-icon-top-level-bg: color-mix(in srgb, var(--theme-icon-top-level-color) 12%, transparent);
+
+  // Anonymous（灰色系）
+  --theme-icon-anonymous-color: #9ca3af;
+  --theme-icon-anonymous-bg: color-mix(in srgb, var(--theme-icon-anonymous-color) 20%, transparent);
+
+  // Field（青色系）
+  --theme-icon-field-color: #06b6d4;
+  --theme-icon-field-bg: color-mix(in srgb, var(--theme-icon-field-color) 12%, transparent);
+
+  // Rule（橙色系）
+  --theme-icon-rule-color: #f59e0b;
+  --theme-icon-rule-bg: color-mix(in srgb, var(--theme-icon-rule-color) 12%, transparent);
+
+  // File（绿色系）
+  --theme-icon-file-color: #10b981;
+  --theme-icon-file-bg: color-mix(in srgb, var(--theme-icon-file-color) 12%, transparent);
+
+  // Leaf（叶子边）- 绿色系
+  --theme-icon-leaf-color: #10b981;
+  --theme-icon-leaf-bg: color-mix(in srgb, var(--theme-icon-leaf-color) 12%, transparent);
+
+  // Non-Leaf（非叶子边）- 橙色系
+  --theme-icon-non-leaf-color: #f59e0b;
+  --theme-icon-non-leaf-bg: color-mix(in srgb, var(--theme-icon-non-leaf-color) 12%, transparent);
+
+  // Avg（平均值）- 青色系
+  --theme-icon-avg-color: #06b6d4;
+  --theme-icon-avg-bg: color-mix(in srgb, var(--theme-icon-avg-color) 12%, transparent);
+
+  // Max（最大值）- 蓝色系
+  --theme-icon-max-color: #3b82f6;
+  --theme-icon-max-bg: color-mix(in srgb, var(--theme-icon-max-color) 12%, transparent);
+
+  // ==================== 过滤器样式 ====================
+  --theme-filter-item-active-bg: #eff6ff;
+  --theme-filter-item-active-color: #3b82f6;
+
+  // ==================== 文件树样式 ====================
+  --theme-file-stat-color: #10b981;
+  --theme-file-stat-bg: #ecfdf5;
+  --theme-tree-node-selected-bg: #eff6ff;
+  --theme-tree-node-selected-hover-bg: #dbeafe;
+  --theme-type-stat-color: #3b82f6;
+  --theme-type-stat-bg: #eff6ff;
+
+  // ==================== DetailPanel 专属语义变量 ====================
+  // 流出边（Outbound）
+  --theme-detail-outbound-color: #3b82f6;
+  --theme-detail-outbound-bg: color-mix(
+    in srgb,
+    var(--theme-detail-outbound-color) 12%,
+    transparent
+  );
+
+  // 流入边（Inbound）
+  --theme-detail-inbound-color: #10b981;
+  --theme-detail-inbound-bg: color-mix(in srgb, var(--theme-detail-inbound-color) 12%, transparent);
+
+  // 源节点图标
+  --theme-detail-source-color: #3b82f6;
+  --theme-detail-source-bg: color-mix(in srgb, var(--theme-detail-source-color) 12%, transparent);
+
+  // 目标节点图标
+  --theme-detail-target-color: #10b981;
+  --theme-detail-target-bg: color-mix(in srgb, var(--theme-detail-target-color) 12%, transparent);
+
+  // 数据流边图标
+  --theme-detail-dataflow-edge-color: #3b82f6;
+  --theme-detail-dataflow-edge-bg: color-mix(
+    in srgb,
+    var(--theme-detail-dataflow-edge-color) 12%,
+    transparent
+  );
+
+  // 规则统计徽章
+  --theme-detail-observe-badge-color: #f59e0b;
+  --theme-detail-assign-badge-color: #10b981;
+
+  // Badge 徽章颜色
+  --theme-detail-badge-field-color: #3b82f6;
+  --theme-detail-badge-rule-color: #f59e0b;
+
+  // 链接颜色
+  --theme-detail-link-color: #3b82f6;
+
+  // 区块标题图标颜色
+  --theme-detail-section-icon-color: #3b82f6;
+
+  // 高亮按钮 hover 颜色
+  --theme-detail-highlight-btn-hover-color: #3b82f6;
+}
+
+// ==================== 深色主题 ====================
+[data-theme='dark'] {
+  // 基础背景色 - 层次分明
+  --theme-bg-primary: #0a0a0a; // 最底层背景，纯黑灰
+  --theme-bg-panel: #1a1a1a; // 面板背景，比底层亮
+  --theme-bg-secondary: #242424; // 卡片/列表项背景
+  --theme-bg-secondary-hover: #2f2f2f; // hover 状态
+  --theme-bg-tertiary: #2d2d2d; // 三级背景
+
+  // 文本色
+  --theme-text-primary: #ededed; // 主要文本
+  --theme-text-secondary: #a3a3a3; // 次要文本
+  --theme-text-tertiary: #737373; // 辅助文本
+
+  // 边框色
+  --theme-border-light: #2a2a2a;
+  --theme-border-base: #3a3a3a;
+
+  // 高亮色
+  --theme-highlight: #3b82f6;
+  --theme-search-highlight: #78350f; // 暗色下搜索高亮
+
+  // ==================== 边图标颜色（深色模式） ====================
+  --theme-icon-edge-decorated-reference: #f87171;
+  --theme-icon-edge-decorated-reference-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-decorated-reference) 20%,
+    transparent
+  );
+  --theme-icon-edge-field-reference: #22d3ee;
+  --theme-icon-edge-field-reference-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-reference) 20%,
+    transparent
+  );
+  --theme-icon-edge-field-to-type: #60a5fa;
+  --theme-icon-edge-field-to-type-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-to-type) 20%,
+    transparent
+  );
+  --theme-icon-edge-field-to-field: #fbbf24;
+  --theme-icon-edge-field-to-field-bg: color-mix(
+    in srgb,
+    var(--theme-icon-edge-field-to-field) 20%,
+    transparent
+  );
+  --theme-icon-edge-default: #737373;
+
+  // ==================== 通用图标颜色（深色模式） ====================
+  --theme-icon-types-color: #60a5fa;
+  --theme-icon-types-bg: color-mix(in srgb, var(--theme-icon-types-color) 20%, transparent);
+  --theme-icon-edges-color: #f87171;
+  --theme-icon-edges-bg: color-mix(in srgb, var(--theme-icon-edges-color) 20%, transparent);
+  --theme-icon-rules-color: #fbbf24;
+  --theme-icon-rules-bg: color-mix(in srgb, var(--theme-icon-rules-color) 20%, transparent);
+  --theme-icon-rule-observe-color: #fbbf24;
+  --theme-icon-rule-observe-bg: color-mix(
+    in srgb,
+    var(--theme-icon-rule-observe-color) 20%,
+    transparent
+  );
+  --theme-icon-rule-assign-color: #34d399;
+  --theme-icon-rule-assign-bg: color-mix(
+    in srgb,
+    var(--theme-icon-rule-assign-color) 20%,
+    transparent
+  );
+
+  --theme-icon-struct-color: #60a5fa;
+  --theme-icon-struct-bg: color-mix(in srgb, var(--theme-icon-struct-color) 20%, transparent);
+
+  --theme-icon-decorated-color: #a78bfa;
+  --theme-icon-decorated-bg: color-mix(in srgb, var(--theme-icon-decorated-color) 20%, transparent);
+
+  --theme-icon-exported-color: #34d399;
+  --theme-icon-exported-bg: color-mix(in srgb, var(--theme-icon-exported-color) 20%, transparent);
+
+  --theme-icon-top-level-color: #fbbf24;
+  --theme-icon-top-level-bg: color-mix(in srgb, var(--theme-icon-top-level-color) 20%, transparent);
+
+  --theme-icon-anonymous-color: #a3a3a3;
+  --theme-icon-anonymous-bg: color-mix(in srgb, var(--theme-icon-anonymous-color) 25%, transparent);
+
+  --theme-icon-field-color: #22d3ee;
+  --theme-icon-field-bg: color-mix(in srgb, var(--theme-icon-field-color) 20%, transparent);
+
+  --theme-icon-rule-color: #fbbf24;
+  --theme-icon-rule-bg: color-mix(in srgb, var(--theme-icon-rule-color) 20%, transparent);
+
+  --theme-icon-file-color: #34d399;
+  --theme-icon-file-bg: color-mix(in srgb, var(--theme-icon-file-color) 20%, transparent);
+
+  // Leaf（叶子边）- 绿色系
+  --theme-icon-leaf-color: #34d399;
+  --theme-icon-leaf-bg: color-mix(in srgb, var(--theme-icon-leaf-color) 20%, transparent);
+
+  // Non-Leaf（非叶子边）- 橙色系
+  --theme-icon-non-leaf-color: #fbbf24;
+  --theme-icon-non-leaf-bg: color-mix(in srgb, var(--theme-icon-non-leaf-color) 20%, transparent);
+
+  // Avg（平均值）- 青色系
+  --theme-icon-avg-color: #22d3ee;
+  --theme-icon-avg-bg: color-mix(in srgb, var(--theme-icon-avg-color) 20%, transparent);
+
+  // Max（最大值）- 蓝色系
+  --theme-icon-max-color: #60a5fa;
+  --theme-icon-max-bg: color-mix(in srgb, var(--theme-icon-max-color) 20%, transparent);
+
+  // ==================== 过滤器样式（深色模式） ====================
+  --theme-filter-item-active-bg: #1e2a3a;
+  --theme-filter-item-active-color: #60a5fa;
+
+  // ==================== 文件树样式（深色模式） ====================
+  --theme-file-stat-color: #34d399;
+  --theme-file-stat-bg: #1a2e1f;
+  --theme-tree-node-selected-bg: #1e2a3a;
+  --theme-tree-node-selected-hover-bg: #2a3a4a;
+  --theme-type-stat-color: #60a5fa;
+  --theme-type-stat-bg: #1e2a3a;
+
+  // ==================== DetailPanel 专属语义变量（深色模式） ====================
+  --theme-detail-outbound-color: #60a5fa;
+  --theme-detail-outbound-bg: color-mix(
+    in srgb,
+    var(--theme-detail-outbound-color) 20%,
+    transparent
+  );
+
+  --theme-detail-inbound-color: #34d399;
+  --theme-detail-inbound-bg: color-mix(in srgb, var(--theme-detail-inbound-color) 20%, transparent);
+
+  --theme-detail-source-color: #60a5fa;
+  --theme-detail-source-bg: color-mix(in srgb, var(--theme-detail-source-color) 20%, transparent);
+
+  --theme-detail-target-color: #34d399;
+  --theme-detail-target-bg: color-mix(in srgb, var(--theme-detail-target-color) 20%, transparent);
+
+  --theme-detail-dataflow-edge-color: #60a5fa;
+  --theme-detail-dataflow-edge-bg: color-mix(
+    in srgb,
+    var(--theme-detail-dataflow-edge-color) 20%,
+    transparent
+  );
+
+  --theme-detail-observe-badge-color: #fbbf24;
+  --theme-detail-assign-badge-color: #34d399;
+
+  --theme-detail-badge-field-color: #60a5fa;
+  --theme-detail-badge-rule-color: #fbbf24;
+
+  --theme-detail-link-color: #60a5fa;
+
+  --theme-detail-section-icon-color: #60a5fa;
+
+  --theme-detail-highlight-btn-hover-color: #60a5fa;
+}
+
+// ==================== 全局背景应用 ====================
+html,
+body {
+  background-color: var(--theme-bg-primary);
+}

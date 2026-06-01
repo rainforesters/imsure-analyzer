@@ -1,0 +1,133 @@
+{
+  "cli": {
+    "name": "ast-analyzer",
+    "description": "TypeScript AST Analyzer - Analyze typedef and ruledef definitions",
+    "version": {
+      "message": "ast-analyzer v{{version}}"
+    },
+    "options": {
+      "debug": "Enable debug mode",
+      "verbose": "Output verbose logs",
+      "silent": "Silent mode, no log output",
+      "locale": "Set language (zh/en)"
+    },
+    "commands": {
+      "analyze": {
+        "description": "Analyze source code files or directories",
+        "args": {
+          "paths": "Source file or directory paths to analyze"
+        },
+        "options": {
+          "format": "Output format (json, yaml)",
+          "output": "Output file path",
+          "pretty": "Pretty print output",
+          "analyzeOnly": "Analyze only without export",
+          "skipExternalTypes": "Skip external type resolution",
+          "exclude": "File patterns to exclude",
+          "noCacheAst": "Disable AST cache",
+          "watch": "Watch file changes",
+          "watchInterval": "Watch interval (milliseconds)",
+          "noIncludeProjectRoot": "Do not include projectRoot in analysis result",
+          "projectRoot": "Project root directory",
+          "tsconfig": "tsconfig.json file path",
+          "noAutoFindTsconfig": "Disable auto-find tsconfig",
+          "baseUrl": "Base URL path",
+          "paths": "Path alias configuration (JSON string or file path)",
+          "pathAlias": "Custom path alias, format: alias:path,alias2:path2"
+        }
+      },
+      "stats": {
+        "description": "Display analysis statistics",
+        "args": {
+          "path": "Analysis result file path"
+        }
+      },
+      "version": {
+        "description": "Display version information"
+      },
+      "help": {
+        "description": "Display help information"
+      }
+    },
+    "messages": {
+      "startingAnalysis": "Starting analysis of {{count}} path(s)...",
+      "analysisComplete": "Analysis complete",
+      "projectRoot": "Project root: {{path}}",
+      "usingPathAliases": "Using path aliases: {{count}}",
+      "resultExported": "Result exported to: {{path}}",
+      "watchModeEnter": "Entering watch mode, press Ctrl+C to exit...",
+      "watchModeStop": "Watch mode stopped",
+      "fileChanged": "File changes detected, re-analyzing...",
+      "analysisFailed": "Analysis failed: {{error}}",
+      "watchingFiles": "Watching {{count}} file(s)..."
+    },
+    "logger": {
+      "fromTsconfigBaseUrl": "Got baseUrl from tsconfig: {{url}}",
+      "fromTsconfigPaths": "Got path aliases from tsconfig: {{paths}}",
+      "fromCommandLineBaseUrl": "Command line baseUrl: {{url}}",
+      "fromCommandLinePaths": "Parsed path aliases from command line",
+      "fromCommandLinePathAlias": "Parsed path alias mapping from command line: {{aliases}}",
+      "fromFilePaths": "Loaded path aliases from file: {{path}}"
+    },
+    "errors": {
+      "unsupportedFormat": "Unsupported file format, please use .json or .yaml/.yml file",
+      "tsconfigLoadFailed": "Failed to load tsconfig: {{error}}",
+      "pathNotExist": "Path does not exist: {{path}}",
+      "pathAliasParseFailed": "Failed to parse path alias option: {{option}}",
+      "pathAliasFileFailed": "Failed to process path alias: {{error}}",
+      "statsReadFailed": "Failed to read statistics: {{error}}",
+      "cliRunFailed": "CLI run failed: {{error}}",
+      "watchError": "Watch error: {{error}}",
+      "errorLabel": "Error:",
+      "stackTraceLabel": "Stack trace:"
+    },
+    "warnings": {
+      "exportStatsMismatch": "Export stats mismatch: actual {{actual}} vs expected {{expected}}",
+      "categoryStatsMismatch": "Category stats mismatch: {{total}} vs {{count}}"
+    },
+    "stats": {
+      "title": "Analysis Stats:",
+      "fileCount": "File count: {{count}}",
+      "typeCount": "Type definitions: {{count}}",
+      "ruleCount": "Rule definitions: {{count}}",
+      "dependencyCount": "Field dependencies: {{count}}",
+      "resultTitle": "Analysis Result Stats:",
+      "basicInfo": "Basic Information:",
+      "version": "Version: {{version}}",
+      "sourceFileCount": "Source file count: {{count}}",
+      "typeDefinitions": "Type Definitions:",
+      "total": "Total: {{count}}",
+      "exportStats": "Export Status Stats:",
+      "exported": "Exported: {{count}}",
+      "notExported": "Not exported: {{count}}",
+      "levelStats": "Level Stats:",
+      "topLevel": "Top-level types: {{count}}",
+      "nested": "Nested types: {{count}}",
+      "nonTopLevelNonNested": "Non-top-level non-nested types: {{count}}",
+      "topLevelStats": "Top-level Type Stats:",
+      "topLevelTotal": "Top-level total: {{count}}",
+      "topLevelExported": "Top-level exported: {{count}}",
+      "topLevelNotExported": "Top-level not exported: {{count}}",
+      "exportRate": "Top-level export rate: {{rate}}",
+      "summary": "Summary:",
+      "exportableTypes": "Exportable types (top-level): {{count}}",
+      "nonExportableTypes": "Non-exportable types (nested + non-top-level): {{count}}",
+      "actualExported": "Actual exported count: {{count}}",
+      "actualExportRate": "Actual export rate (based on exportable types): {{rate}}",
+      "ruleDefinitions": "Rule Definitions:",
+      "assignmentStats": "Assignment Type Stats:",
+      "direct": "Direct assignment",
+      "methodCall": "Method call",
+      "asyncCall": "Async call",
+      "fieldDependencies": "Field dependencies: {{count}}",
+      "fileMapping": "File Mapping:",
+      "filesWithTypes": "Files with types: {{count}}",
+      "filesWithRules": "Files with rules: {{count}}"
+    },
+    "help": {
+      "hint": "Hint:",
+      "useHelp": "Use --help for help information",
+      "useDebug": "Use --debug for detailed error information"
+    }
+  }
+}

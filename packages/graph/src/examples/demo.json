@@ -1,0 +1,5533 @@
+{
+  "typedef": {
+    "typeDefinitions": {
+      "src/main.ts:8:1:@anonymous": {
+        "id": "src/main.ts:8:1:@anonymous",
+        "name": "@anonymous",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/main.ts",
+          "startLine": 8,
+          "startColumn": 1,
+          "endLine": 8,
+          "endColumn": 12
+        },
+        "isAnonymous": true,
+        "isTopLevel": true,
+        "fields": []
+      },
+      "src/wesure/basic/App.ts:7:21:Application": {
+        "id": "src/wesure/basic/App.ts:7:21:Application",
+        "name": "Application",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/basic/App.ts",
+          "startLine": 7,
+          "startColumn": 21,
+          "endLine": 10,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "name",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/basic/App.ts",
+              "startLine": 8,
+              "startColumn": 3,
+              "endLine": 8,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "store",
+            "typeId": "src/wesure/basic/Store.ts:8:22:Store",
+            "location": {
+              "filePath": "src/wesure/basic/App.ts",
+              "startLine": 9,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 15
+            }
+          }
+        ]
+      },
+      "src/wesure/basic/River.ts:5:22:River": {
+        "id": "src/wesure/basic/River.ts:5:22:River",
+        "name": "River",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/basic/River.ts",
+          "startLine": 5,
+          "startColumn": 22,
+          "endLine": 9,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "store",
+            "typeId": "src/wesure/basic/Store.ts:8:22:Store",
+            "location": {
+              "filePath": "src/wesure/basic/River.ts",
+              "startLine": 6,
+              "startColumn": 3,
+              "endLine": 6,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "route",
+            "typeId": "src/wesure/basic/Router.ts:4:22:Route",
+            "location": {
+              "filePath": "src/wesure/basic/River.ts",
+              "startLine": 7,
+              "startColumn": 3,
+              "endLine": 7,
+              "endColumn": 15
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@noinit",
+            "location": {
+              "filePath": "src/wesure/basic/River.ts",
+              "startLine": 8,
+              "startColumn": 3,
+              "endLine": 8,
+              "endColumn": 18
+            }
+          }
+        ]
+      },
+      "src/wesure/basic/Router.ts:4:22:Route": {
+        "id": "src/wesure/basic/Router.ts:4:22:Route",
+        "name": "Route",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/basic/Router.ts",
+          "startLine": 4,
+          "startColumn": 22,
+          "endLine": 7,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:unknown",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/basic/Router.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 5,
+              "endColumn": 60
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/wesure/basic/Router.ts",
+              "startLine": 6,
+              "startColumn": 3,
+              "endLine": 6,
+              "endColumn": 29
+            }
+          }
+        ]
+      },
+      "src/wesure/basic/Store.ts:3:25:UserInfo": {
+        "id": "src/wesure/basic/Store.ts:3:25:UserInfo",
+        "name": "UserInfo",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/basic/Store.ts",
+          "startLine": 3,
+          "startColumn": 25,
+          "endLine": 6,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/basic/Store.ts",
+              "startLine": 4,
+              "startColumn": 3,
+              "endLine": 4,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "name",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/basic/Store.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 5,
+              "endColumn": 15
+            }
+          }
+        ]
+      },
+      "src/wesure/basic/Store.ts:8:22:Store": {
+        "id": "src/wesure/basic/Store.ts:8:22:Store",
+        "name": "Store",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/basic/Store.ts",
+          "startLine": 8,
+          "startColumn": 22,
+          "endLine": 11,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "userInfo",
+            "typeId": "src/wesure/basic/Store.ts:3:25:UserInfo",
+            "location": {
+              "filePath": "src/wesure/basic/Store.ts",
+              "startLine": 9,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 21
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@noinit",
+            "location": {
+              "filePath": "src/wesure/basic/Store.ts",
+              "startLine": 10,
+              "startColumn": 3,
+              "endLine": 10,
+              "endColumn": 18
+            }
+          }
+        ]
+      },
+      "src/wesure/page/ExchangePage.ts:12:29:ExchangePage": {
+        "id": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "name": "ExchangePage",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 12,
+          "startColumn": 29,
+          "endLine": 23,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "river",
+            "typeId": "src/wesure/basic/River.ts:5:22:River",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 13,
+              "startColumn": 3,
+              "endLine": 13,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "productList",
+            "typeId": "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 14,
+              "startColumn": 3,
+              "endLine": 14,
+              "endColumn": 28
+            }
+          },
+          {
+            "name": "increaseTotalAmount",
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 15,
+              "startColumn": 3,
+              "endLine": 15,
+              "endColumn": 32
+            }
+          },
+          {
+            "name": "decreaseTotalAmount",
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 16,
+              "startColumn": 3,
+              "endLine": 16,
+              "endColumn": 32
+            }
+          },
+          {
+            "name": "diffAmount",
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 17,
+              "startColumn": 3,
+              "endLine": 17,
+              "endColumn": 23
+            }
+          },
+          {
+            "name": "canDo",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 18,
+              "startColumn": 3,
+              "endLine": 18,
+              "endColumn": 14
+            }
+          },
+          {
+            "name": "input",
+            "typeId": "src/wesure/page/ExchangePage.ts:19:10:@anonymous",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 19,
+              "startColumn": 3,
+              "endLine": 22,
+              "endColumn": 5
+            }
+          }
+        ]
+      },
+      "src/wesure/page/ExchangePage.ts:19:10:@anonymous": {
+        "id": "src/wesure/page/ExchangePage.ts:19:10:@anonymous",
+        "name": "ExchangePage/input",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 19,
+          "startColumn": 10,
+          "endLine": 22,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "fields": [
+          {
+            "name": "_aggregators",
+            "typeId": "imsure:0:0:array",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 20,
+              "startColumn": 5,
+              "endLine": 20,
+              "endColumn": 72
+            }
+          },
+          {
+            "name": "exchange",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 21,
+              "startColumn": 5,
+              "endLine": 21,
+              "endColumn": 19
+            }
+          }
+        ],
+        "parentTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage"
+      },
+      "src/wesure/page/ExchangePage.ts:26:20:Aggregator": {
+        "id": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "name": "Aggregator",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 26,
+          "startColumn": 20,
+          "endLine": 30,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "backRef",
+            "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 27,
+              "startColumn": 3,
+              "endLine": 27,
+              "endColumn": 24
+            }
+          },
+          {
+            "name": "item",
+            "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 28,
+              "startColumn": 3,
+              "endLine": 28,
+              "endColumn": 20
+            }
+          },
+          {
+            "name": "oldQuantity",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 29,
+              "startColumn": 3,
+              "endLine": 29,
+              "endColumn": 21
+            }
+          }
+        ]
+      },
+      "src/wesure/page/ProductsPage.ts:11:29:ProductsPage": {
+        "id": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "name": "ProductsPage",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 11,
+          "startColumn": 29,
+          "endLine": 19,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "river",
+            "typeId": "src/wesure/basic/River.ts:5:22:River",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 12,
+              "startColumn": 3,
+              "endLine": 12,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "productList",
+            "typeId": "src/wesure/struct/Product.ts:149:25:Products",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 13,
+              "startColumn": 3,
+              "endLine": 13,
+              "endColumn": 24
+            }
+          },
+          {
+            "name": "skuPicker",
+            "typeId": "src/wesure/page/ProductsPage.ts:14:14:@anonymous",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 14,
+              "startColumn": 3,
+              "endLine": 18,
+              "endColumn": 5
+            }
+          }
+        ]
+      },
+      "src/wesure/page/ProductsPage.ts:14:14:@anonymous": {
+        "id": "src/wesure/page/ProductsPage.ts:14:14:@anonymous",
+        "name": "ProductsPage/skuPicker",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 14,
+          "startColumn": 14,
+          "endLine": 18,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "fields": [
+          {
+            "name": "cartProduct",
+            "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 15,
+              "startColumn": 5,
+              "endLine": 15,
+              "endColumn": 29
+            }
+          },
+          {
+            "name": "confirm",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 16,
+              "startColumn": 5,
+              "endLine": 16,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "open",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 17,
+              "startColumn": 5,
+              "endLine": 17,
+              "endColumn": 15
+            }
+          }
+        ],
+        "parentTypeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage"
+      },
+      "src/wesure/struct/CartProduct.ts:18:28:CartProduct": {
+        "id": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "name": "CartProduct",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 18,
+          "startColumn": 28,
+          "endLine": 39,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 19,
+              "startColumn": 3,
+              "endLine": 19,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "picture",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 20,
+              "startColumn": 3,
+              "endLine": 20,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "product",
+            "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 21,
+              "startColumn": 3,
+              "endLine": 21,
+              "endColumn": 19
+            }
+          },
+          {
+            "name": "quantity",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 22,
+              "startColumn": 3,
+              "endLine": 22,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "totalAmount",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 23,
+              "startColumn": 3,
+              "endLine": 23,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "originalTotalAmount",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 24,
+              "startColumn": 3,
+              "endLine": 24,
+              "endColumn": 29
+            }
+          },
+          {
+            "name": "checked",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 25,
+              "startColumn": 3,
+              "endLine": 25,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "canIncreaseQuantity",
+            "typeId": "src/wesure/types/bool.ts:8:23:bool_1",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 27,
+              "startColumn": 3,
+              "endLine": 27,
+              "endColumn": 30
+            }
+          },
+          {
+            "name": "canDecreaseQuantity",
+            "typeId": "src/wesure/types/bool.ts:3:23:bool_0",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 28,
+              "startColumn": 3,
+              "endLine": 28,
+              "endColumn": 30
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 30,
+              "startColumn": 3,
+              "endLine": 38,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/CartProduct.ts:148:29:CartProducts": {
+        "id": "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+        "name": "CartProducts",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 148,
+          "startColumn": 29,
+          "endLine": 150,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:CArray",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 149,
+              "startColumn": 3,
+              "endLine": 149,
+              "endColumn": 57
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Product.ts:7:24:Product": {
+        "id": "src/wesure/struct/Product.ts:7:24:Product",
+        "name": "Product",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 7,
+          "startColumn": 24,
+          "endLine": 41,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 8,
+              "startColumn": 3,
+              "endLine": 8,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "name",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 9,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "picture",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 10,
+              "startColumn": 3,
+              "endLine": 10,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "pictures",
+            "typeId": "imsure:0:0:array",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 11,
+              "startColumn": 3,
+              "endLine": 11,
+              "endColumn": 55
+            }
+          },
+          {
+            "name": "price",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 13,
+              "startColumn": 3,
+              "endLine": 13,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "originalPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 14,
+              "startColumn": 3,
+              "endLine": 14,
+              "endColumn": 23
+            }
+          },
+          {
+            "name": "displayPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 15,
+              "startColumn": 3,
+              "endLine": 15,
+              "endColumn": 22
+            }
+          },
+          {
+            "name": "settlementPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 16,
+              "startColumn": 3,
+              "endLine": 16,
+              "endColumn": 25
+            }
+          },
+          {
+            "name": "discountAmount",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 17,
+              "startColumn": 3,
+              "endLine": 17,
+              "endColumn": 24
+            }
+          },
+          {
+            "name": "useOriginalPrice",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 18,
+              "startColumn": 3,
+              "endLine": 18,
+              "endColumn": 25
+            }
+          },
+          {
+            "name": "hasOriginalPrice",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 19,
+              "startColumn": 3,
+              "endLine": 19,
+              "endColumn": 25
+            }
+          },
+          {
+            "name": "stock",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 21,
+              "startColumn": 3,
+              "endLine": 21,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "minQuantity",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 22,
+              "startColumn": 3,
+              "endLine": 22,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "maxQuantity",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 23,
+              "startColumn": 3,
+              "endLine": 23,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "stepQuantity",
+            "typeId": "src/wesure/struct/Product.ts:24:17:@anonymous",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 24,
+              "startColumn": 3,
+              "endLine": 27,
+              "endColumn": 5
+            }
+          },
+          {
+            "name": "skuSelector",
+            "typeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 29,
+              "startColumn": 3,
+              "endLine": 29,
+              "endColumn": 27
+            }
+          },
+          {
+            "name": "skuPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 30,
+              "startColumn": 3,
+              "endLine": 30,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "skuOriginalPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 31,
+              "startColumn": 3,
+              "endLine": 31,
+              "endColumn": 26
+            }
+          },
+          {
+            "name": "skuPicture",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 32,
+              "startColumn": 3,
+              "endLine": 32,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "skuStock",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 33,
+              "startColumn": 3,
+              "endLine": 33,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "hasSkuOriginalPrice",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 34,
+              "startColumn": 3,
+              "endLine": 34,
+              "endColumn": 28
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 36,
+              "startColumn": 3,
+              "endLine": 40,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Product.ts:24:17:@anonymous": {
+        "id": "src/wesure/struct/Product.ts:24:17:@anonymous",
+        "name": "Product/stepQuantity",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 24,
+          "startColumn": 17,
+          "endLine": 27,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "originalTypeId": "imsure:0:0:int32",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 25,
+              "startColumn": 5,
+              "endLine": 25,
+              "endColumn": 19
+            }
+          },
+          {
+            "name": "@adjust",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 26,
+              "startColumn": 5,
+              "endLine": 26,
+              "endColumn": 35
+            }
+          }
+        ],
+        "parentTypeId": "src/wesure/struct/Product.ts:7:24:Product"
+      },
+      "src/wesure/struct/Product.ts:149:25:Products": {
+        "id": "src/wesure/struct/Product.ts:149:25:Products",
+        "name": "Products",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 149,
+          "startColumn": 25,
+          "endLine": 151,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:array",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 150,
+              "startColumn": 3,
+              "endLine": 150,
+              "endColumn": 52
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:18:12:Id": {
+        "id": "src/wesure/struct/Sku.ts:18:12:Id",
+        "name": "Id",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 18,
+          "startColumn": 12,
+          "endLine": 21,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "originalTypeId": "imsure:0:0:string",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 19,
+              "startColumn": 3,
+              "endLine": 19,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 20,
+              "startColumn": 3,
+              "endLine": 20,
+              "endColumn": 54
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:24:27:LabelValue": {
+        "id": "src/wesure/struct/Sku.ts:24:27:LabelValue",
+        "name": "LabelValue",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 24,
+          "startColumn": 27,
+          "endLine": 34,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "src/wesure/struct/Sku.ts:18:12:Id",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 25,
+              "startColumn": 3,
+              "endLine": 25,
+              "endColumn": 9
+            }
+          },
+          {
+            "name": "name",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 26,
+              "startColumn": 3,
+              "endLine": 26,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "used",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 27,
+              "startColumn": 3,
+              "endLine": 27,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "disabled",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 28,
+              "startColumn": 3,
+              "endLine": 28,
+              "endColumn": 17
+            }
+          },
+          {
+            "name": "checked",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 29,
+              "startColumn": 3,
+              "endLine": 29,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "pathSet",
+            "typeId": "src/wesure/struct/Sku.ts:30:12:@anonymous",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 30,
+              "startColumn": 3,
+              "endLine": 33,
+              "endColumn": 5
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:30:12:@anonymous": {
+        "id": "src/wesure/struct/Sku.ts:30:12:@anonymous",
+        "name": "LabelValue/pathSet",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 30,
+          "startColumn": 12,
+          "endLine": 33,
+          "endColumn": 5
+        },
+        "isAnonymous": true,
+        "originalTypeId": "imsure:0:0:unknown",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 31,
+              "startColumn": 5,
+              "endLine": 31,
+              "endColumn": 46
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 32,
+              "startColumn": 5,
+              "endLine": 32,
+              "endColumn": 38
+            }
+          }
+        ],
+        "parentTypeId": "src/wesure/struct/Sku.ts:24:27:LabelValue"
+      },
+      "src/wesure/struct/Sku.ts:37:28:LabelValues": {
+        "id": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+        "name": "LabelValues",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 37,
+          "startColumn": 28,
+          "endLine": 39,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:CArray",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 38,
+              "startColumn": 3,
+              "endLine": 38,
+              "endColumn": 56
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:42:22:Label": {
+        "id": "src/wesure/struct/Sku.ts:42:22:Label",
+        "name": "Label",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 42,
+          "startColumn": 22,
+          "endLine": 52,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "src/wesure/struct/Sku.ts:18:12:Id",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 43,
+              "startColumn": 3,
+              "endLine": 43,
+              "endColumn": 9
+            }
+          },
+          {
+            "name": "name",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 44,
+              "startColumn": 3,
+              "endLine": 44,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "value",
+            "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 45,
+              "startColumn": 3,
+              "endLine": 45,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "enabled",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 46,
+              "startColumn": 3,
+              "endLine": 46,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "used",
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 47,
+              "startColumn": 3,
+              "endLine": 47,
+              "endColumn": 13
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 48,
+              "startColumn": 3,
+              "endLine": 51,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:67:23:Labels": {
+        "id": "src/wesure/struct/Sku.ts:67:23:Labels",
+        "name": "Labels",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 67,
+          "startColumn": 23,
+          "endLine": 69,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:CArray",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 68,
+              "startColumn": 3,
+              "endLine": 68,
+              "endColumn": 51
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:72:25:RefLabel": {
+        "id": "src/wesure/struct/Sku.ts:72:25:RefLabel",
+        "name": "RefLabel",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 72,
+          "startColumn": 25,
+          "endLine": 75,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "nameRef",
+            "typeId": "src/wesure/struct/Sku.ts:42:22:Label",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 73,
+              "startColumn": 3,
+              "endLine": 73,
+              "endColumn": 17
+            }
+          },
+          {
+            "name": "valueRef",
+            "typeId": "src/wesure/struct/Sku.ts:24:27:LabelValue",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 74,
+              "startColumn": 3,
+              "endLine": 74,
+              "endColumn": 23
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:78:26:RefLabels": {
+        "id": "src/wesure/struct/Sku.ts:78:26:RefLabels",
+        "name": "RefLabels",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 78,
+          "startColumn": 26,
+          "endLine": 80,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:CArray",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 79,
+              "startColumn": 3,
+              "endLine": 79,
+              "endColumn": 54
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:83:20:Sku": {
+        "id": "src/wesure/struct/Sku.ts:83:20:Sku",
+        "name": "Sku",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 83,
+          "startColumn": 20,
+          "endLine": 95,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "id",
+            "typeId": "src/wesure/struct/Sku.ts:18:12:Id",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 84,
+              "startColumn": 3,
+              "endLine": 84,
+              "endColumn": 9
+            }
+          },
+          {
+            "name": "picture",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 85,
+              "startColumn": 3,
+              "endLine": 85,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "originalPrice",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 86,
+              "startColumn": 3,
+              "endLine": 86,
+              "endColumn": 23
+            }
+          },
+          {
+            "name": "price",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 87,
+              "startColumn": 3,
+              "endLine": 87,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "stock",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 88,
+              "startColumn": 3,
+              "endLine": 88,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "labels",
+            "typeId": "src/wesure/struct/Sku.ts:78:26:RefLabels",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 89,
+              "startColumn": 3,
+              "endLine": 89,
+              "endColumn": 20
+            }
+          },
+          {
+            "name": "input",
+            "typeId": "imsure:0:0:unknown",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 90,
+              "startColumn": 3,
+              "endLine": 90,
+              "endColumn": 26
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 91,
+              "startColumn": 3,
+              "endLine": 94,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:128:21:Skus": {
+        "id": "src/wesure/struct/Sku.ts:128:21:Skus",
+        "name": "Skus",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 128,
+          "startColumn": 21,
+          "endLine": 130,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:CArray",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 129,
+              "startColumn": 3,
+              "endLine": 129,
+              "endColumn": 49
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:133:18:Selected": {
+        "id": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "name": "Selected",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 133,
+          "startColumn": 18,
+          "endLine": 144,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "fields": [
+          {
+            "name": "index",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 134,
+              "startColumn": 3,
+              "endLine": 134,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "value",
+            "typeId": "src/wesure/struct/Sku.ts:24:27:LabelValue",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 135,
+              "startColumn": 3,
+              "endLine": 135,
+              "endColumn": 20
+            }
+          },
+          {
+            "name": "values",
+            "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 136,
+              "startColumn": 3,
+              "endLine": 136,
+              "endColumn": 22
+            }
+          },
+          {
+            "name": "labels",
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 137,
+              "startColumn": 3,
+              "endLine": 137,
+              "endColumn": 17
+            }
+          },
+          {
+            "name": "sku",
+            "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 138,
+              "startColumn": 3,
+              "endLine": 138,
+              "endColumn": 11
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 139,
+              "startColumn": 3,
+              "endLine": 143,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/struct/Sku.ts:214:28:SkuSelector": {
+        "id": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "name": "SkuSelector",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 214,
+          "startColumn": 28,
+          "endLine": 224,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "skusMap",
+            "typeId": "imsure:0:0:object",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 215,
+              "startColumn": 3,
+              "endLine": 215,
+              "endColumn": 68
+            }
+          },
+          {
+            "name": "selected",
+            "typeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 216,
+              "startColumn": 3,
+              "endLine": 216,
+              "endColumn": 21
+            }
+          },
+          {
+            "name": "labels",
+            "typeId": "src/wesure/struct/Sku.ts:67:23:Labels",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 217,
+              "startColumn": 3,
+              "endLine": 217,
+              "endColumn": 17
+            }
+          },
+          {
+            "name": "skus",
+            "typeId": "src/wesure/struct/Sku.ts:128:21:Skus",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 218,
+              "startColumn": 3,
+              "endLine": 218,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "input",
+            "typeId": "imsure:0:0:unknown",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 219,
+              "startColumn": 3,
+              "endLine": 219,
+              "endColumn": 34
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 220,
+              "startColumn": 3,
+              "endLine": 223,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/types/bool.ts:3:23:bool_0": {
+        "id": "src/wesure/types/bool.ts:3:23:bool_0",
+        "name": "bool_0",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/types/bool.ts",
+          "startLine": 3,
+          "startColumn": 23,
+          "endLine": 6,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:bool",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/types/bool.ts",
+              "startLine": 4,
+              "startColumn": 3,
+              "endLine": 4,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "@mock",
+            "location": {
+              "filePath": "src/wesure/types/bool.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 5,
+              "endColumn": 23
+            }
+          }
+        ]
+      },
+      "src/wesure/types/bool.ts:8:23:bool_1": {
+        "id": "src/wesure/types/bool.ts:8:23:bool_1",
+        "name": "bool_1",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/types/bool.ts",
+          "startLine": 8,
+          "startColumn": 23,
+          "endLine": 12,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:bool",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/types/bool.ts",
+              "startLine": 9,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "@mock",
+            "location": {
+              "filePath": "src/wesure/types/bool.ts",
+              "startLine": 10,
+              "startColumn": 3,
+              "endLine": 10,
+              "endColumn": 22
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/wesure/types/bool.ts",
+              "startLine": 11,
+              "startColumn": 3,
+              "endLine": 11,
+              "endColumn": 23
+            }
+          }
+        ]
+      },
+      "src/wesure/types/money.ts:5:22:money": {
+        "id": "src/wesure/types/money.ts:5:22:money",
+        "name": "money",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 5,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:string",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 6,
+              "startColumn": 3,
+              "endLine": 6,
+              "endColumn": 37
+            }
+          },
+          {
+            "name": "@mock",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 7,
+              "startColumn": 3,
+              "endLine": 9,
+              "endColumn": 4
+            }
+          },
+          {
+            "name": "@value",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 10,
+              "startColumn": 3,
+              "endLine": 10,
+              "endColumn": 25
+            }
+          },
+          {
+            "name": "@adjust",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 11,
+              "startColumn": 3,
+              "endLine": 22,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/types/money.ts:25:25:MulMoney": {
+        "id": "src/wesure/types/money.ts:25:25:MulMoney",
+        "name": "MulMoney",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 25,
+          "startColumn": 25,
+          "endLine": 34,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "money",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 26,
+              "startColumn": 3,
+              "endLine": 26,
+              "endColumn": 15
+            }
+          },
+          {
+            "name": "num",
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 27,
+              "startColumn": 3,
+              "endLine": 27,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "result",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 28,
+              "startColumn": 3,
+              "endLine": 28,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "resultNumber",
+            "typeId": "imsure:0:0:float64",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 29,
+              "startColumn": 3,
+              "endLine": 29,
+              "endColumn": 24
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 30,
+              "startColumn": 3,
+              "endLine": 33,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/types/money.ts:56:25:AddMoney": {
+        "id": "src/wesure/types/money.ts:56:25:AddMoney",
+        "name": "AddMoney",
+        "kind": "struct",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 56,
+          "startColumn": 25,
+          "endLine": 64,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "fields": [
+          {
+            "name": "add",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 57,
+              "startColumn": 3,
+              "endLine": 57,
+              "endColumn": 13
+            }
+          },
+          {
+            "name": "result",
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 58,
+              "startColumn": 3,
+              "endLine": 58,
+              "endColumn": 16
+            }
+          },
+          {
+            "name": "resultNumber",
+            "typeId": "imsure:0:0:float64",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 59,
+              "startColumn": 3,
+              "endLine": 59,
+              "endColumn": 24
+            }
+          }
+        ],
+        "metaSymbols": [
+          {
+            "name": "@init",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 60,
+              "startColumn": 3,
+              "endLine": 63,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/types/money.ts:93:25:FmtMoney": {
+        "id": "src/wesure/types/money.ts:93:25:FmtMoney",
+        "name": "FmtMoney",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 93,
+          "startColumn": 25,
+          "endLine": 98,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "src/wesure/types/money.ts:5:22:money",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 94,
+              "startColumn": 3,
+              "endLine": 94,
+              "endColumn": 17
+            }
+          },
+          {
+            "name": "@adjust",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 95,
+              "startColumn": 3,
+              "endLine": 97,
+              "endColumn": 4
+            }
+          }
+        ]
+      },
+      "src/wesure/types/string.ts:3:30:TrimmedString": {
+        "id": "src/wesure/types/string.ts:3:30:TrimmedString",
+        "name": "TrimmedString",
+        "kind": "decorated",
+        "location": {
+          "filePath": "src/wesure/types/string.ts",
+          "startLine": 3,
+          "startColumn": 30,
+          "endLine": 6,
+          "endColumn": 3
+        },
+        "isTopLevel": true,
+        "isExported": true,
+        "originalTypeId": "imsure:0:0:string",
+        "metaSymbols": [
+          {
+            "name": "@type",
+            "location": {
+              "filePath": "src/wesure/types/string.ts",
+              "startLine": 4,
+              "startColumn": 3,
+              "endLine": 4,
+              "endColumn": 18
+            }
+          },
+          {
+            "name": "@adjust",
+            "location": {
+              "filePath": "src/wesure/types/string.ts",
+              "startLine": 5,
+              "startColumn": 3,
+              "endLine": 5,
+              "endColumn": 35
+            }
+          }
+        ]
+      }
+    },
+    "typeDependencies": {
+      "src/wesure/basic/App.ts:7:21:Application": [
+        "imsure:0:0:string",
+        "src/wesure/basic/Store.ts:8:22:Store"
+      ],
+      "src/wesure/basic/River.ts:5:22:River": [
+        "src/wesure/basic/Store.ts:8:22:Store",
+        "src/wesure/basic/Router.ts:4:22:Route"
+      ],
+      "src/wesure/basic/Router.ts:4:22:Route": ["imsure:0:0:unknown"],
+      "src/wesure/basic/Store.ts:3:25:UserInfo": ["imsure:0:0:string"],
+      "src/wesure/basic/Store.ts:8:22:Store": ["src/wesure/basic/Store.ts:3:25:UserInfo"],
+      "src/wesure/page/ExchangePage.ts:12:29:ExchangePage": [
+        "src/wesure/basic/River.ts:5:22:River",
+        "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+        "src/wesure/types/money.ts:93:25:FmtMoney",
+        "imsure:0:0:bool",
+        "src/wesure/page/ExchangePage.ts:19:10:@anonymous"
+      ],
+      "src/wesure/page/ExchangePage.ts:19:10:@anonymous": ["imsure:0:0:array", "imsure:0:0:bool"],
+      "src/wesure/page/ExchangePage.ts:26:20:Aggregator": [
+        "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "imsure:0:0:int32"
+      ],
+      "src/wesure/page/ProductsPage.ts:11:29:ProductsPage": [
+        "src/wesure/basic/River.ts:5:22:River",
+        "src/wesure/struct/Product.ts:149:25:Products",
+        "src/wesure/page/ProductsPage.ts:14:14:@anonymous"
+      ],
+      "src/wesure/page/ProductsPage.ts:14:14:@anonymous": [
+        "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "imsure:0:0:bool"
+      ],
+      "src/wesure/struct/CartProduct.ts:18:28:CartProduct": [
+        "imsure:0:0:string",
+        "src/wesure/struct/Product.ts:7:24:Product",
+        "imsure:0:0:int32",
+        "src/wesure/types/money.ts:5:22:money",
+        "imsure:0:0:bool",
+        "src/wesure/types/bool.ts:8:23:bool_1",
+        "src/wesure/types/bool.ts:3:23:bool_0"
+      ],
+      "src/wesure/struct/CartProduct.ts:148:29:CartProducts": ["imsure:0:0:CArray"],
+      "src/wesure/struct/Product.ts:7:24:Product": [
+        "imsure:0:0:string",
+        "imsure:0:0:array",
+        "src/wesure/types/money.ts:5:22:money",
+        "imsure:0:0:bool",
+        "imsure:0:0:int32",
+        "src/wesure/struct/Product.ts:24:17:@anonymous",
+        "src/wesure/struct/Sku.ts:214:28:SkuSelector"
+      ],
+      "src/wesure/struct/Product.ts:24:17:@anonymous": ["imsure:0:0:int32"],
+      "src/wesure/struct/Product.ts:149:25:Products": ["imsure:0:0:array"],
+      "src/wesure/struct/Sku.ts:18:12:Id": ["imsure:0:0:string"],
+      "src/wesure/struct/Sku.ts:24:27:LabelValue": [
+        "src/wesure/struct/Sku.ts:18:12:Id",
+        "imsure:0:0:string",
+        "imsure:0:0:bool",
+        "src/wesure/struct/Sku.ts:30:12:@anonymous"
+      ],
+      "src/wesure/struct/Sku.ts:30:12:@anonymous": ["imsure:0:0:unknown"],
+      "src/wesure/struct/Sku.ts:37:28:LabelValues": ["imsure:0:0:CArray"],
+      "src/wesure/struct/Sku.ts:42:22:Label": [
+        "src/wesure/struct/Sku.ts:18:12:Id",
+        "imsure:0:0:string",
+        "src/wesure/struct/Sku.ts:37:28:LabelValues",
+        "imsure:0:0:bool"
+      ],
+      "src/wesure/struct/Sku.ts:67:23:Labels": ["imsure:0:0:CArray"],
+      "src/wesure/struct/Sku.ts:72:25:RefLabel": [
+        "src/wesure/struct/Sku.ts:42:22:Label",
+        "src/wesure/struct/Sku.ts:24:27:LabelValue"
+      ],
+      "src/wesure/struct/Sku.ts:78:26:RefLabels": ["imsure:0:0:CArray"],
+      "src/wesure/struct/Sku.ts:83:20:Sku": [
+        "src/wesure/struct/Sku.ts:18:12:Id",
+        "imsure:0:0:string",
+        "src/wesure/types/money.ts:5:22:money",
+        "imsure:0:0:int32",
+        "src/wesure/struct/Sku.ts:78:26:RefLabels",
+        "imsure:0:0:unknown"
+      ],
+      "src/wesure/struct/Sku.ts:128:21:Skus": ["imsure:0:0:CArray"],
+      "src/wesure/struct/Sku.ts:133:18:Selected": [
+        "imsure:0:0:int32",
+        "src/wesure/struct/Sku.ts:24:27:LabelValue",
+        "src/wesure/struct/Sku.ts:37:28:LabelValues",
+        "imsure:0:0:string",
+        "src/wesure/struct/Sku.ts:83:20:Sku"
+      ],
+      "src/wesure/struct/Sku.ts:214:28:SkuSelector": [
+        "imsure:0:0:object",
+        "src/wesure/struct/Sku.ts:133:18:Selected",
+        "src/wesure/struct/Sku.ts:67:23:Labels",
+        "src/wesure/struct/Sku.ts:128:21:Skus",
+        "imsure:0:0:unknown"
+      ],
+      "src/wesure/types/bool.ts:3:23:bool_0": ["imsure:0:0:bool"],
+      "src/wesure/types/bool.ts:8:23:bool_1": ["imsure:0:0:bool"],
+      "src/wesure/types/money.ts:5:22:money": ["imsure:0:0:string"],
+      "src/wesure/types/money.ts:25:25:MulMoney": [
+        "src/wesure/types/money.ts:5:22:money",
+        "imsure:0:0:int32",
+        "imsure:0:0:float64"
+      ],
+      "src/wesure/types/money.ts:56:25:AddMoney": [
+        "src/wesure/types/money.ts:5:22:money",
+        "imsure:0:0:float64"
+      ],
+      "src/wesure/types/money.ts:93:25:FmtMoney": ["src/wesure/types/money.ts:5:22:money"],
+      "src/wesure/types/string.ts:3:30:TrimmedString": ["imsure:0:0:string"]
+    },
+    "typeRegistry": {
+      "src/main.ts:8:1:@anonymous": {
+        "id": "src/main.ts:8:1:@anonymous",
+        "name": "@anonymous",
+        "source": "local",
+        "location": {
+          "filePath": "src/main.ts",
+          "startLine": 8,
+          "startColumn": 1,
+          "endLine": 8,
+          "endColumn": 12
+        }
+      },
+      "imsure:0:0:string": {
+        "id": "imsure:0:0:string",
+        "name": "string",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "string"
+        }
+      },
+      "src/wesure/basic/App.ts:7:21:Application": {
+        "id": "src/wesure/basic/App.ts:7:21:Application",
+        "name": "Application",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/basic/App.ts",
+          "startLine": 7,
+          "startColumn": 21,
+          "endLine": 10,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/basic/River.ts:5:22:River": {
+        "id": "src/wesure/basic/River.ts:5:22:River",
+        "name": "River",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/basic/River.ts",
+          "startLine": 5,
+          "startColumn": 22,
+          "endLine": 9,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:unknown": {
+        "id": "imsure:0:0:unknown",
+        "name": "unknown",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "unknown"
+        }
+      },
+      "src/wesure/basic/Router.ts:4:22:Route": {
+        "id": "src/wesure/basic/Router.ts:4:22:Route",
+        "name": "Route",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/basic/Router.ts",
+          "startLine": 4,
+          "startColumn": 22,
+          "endLine": 7,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/basic/Store.ts:3:25:UserInfo": {
+        "id": "src/wesure/basic/Store.ts:3:25:UserInfo",
+        "name": "UserInfo",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/basic/Store.ts",
+          "startLine": 3,
+          "startColumn": 25,
+          "endLine": 6,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/basic/Store.ts:8:22:Store": {
+        "id": "src/wesure/basic/Store.ts:8:22:Store",
+        "name": "Store",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/basic/Store.ts",
+          "startLine": 8,
+          "startColumn": 22,
+          "endLine": 11,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:bool": {
+        "id": "imsure:0:0:bool",
+        "name": "bool",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "bool"
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:12:29:ExchangePage": {
+        "id": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "name": "ExchangePage",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 12,
+          "startColumn": 29,
+          "endLine": 23,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:array": {
+        "id": "imsure:0:0:array",
+        "name": "array",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "array"
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:19:10:@anonymous": {
+        "id": "src/wesure/page/ExchangePage.ts:19:10:@anonymous",
+        "name": "ExchangePage/input",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 19,
+          "startColumn": 10,
+          "endLine": 22,
+          "endColumn": 5
+        }
+      },
+      "imsure:0:0:int32": {
+        "id": "imsure:0:0:int32",
+        "name": "int32",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "int32"
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:26:20:Aggregator": {
+        "id": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "name": "Aggregator",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 26,
+          "startColumn": 20,
+          "endLine": 30,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/page/ProductsPage.ts:11:29:ProductsPage": {
+        "id": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "name": "ProductsPage",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 11,
+          "startColumn": 29,
+          "endLine": 19,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/page/ProductsPage.ts:14:14:@anonymous": {
+        "id": "src/wesure/page/ProductsPage.ts:14:14:@anonymous",
+        "name": "ProductsPage/skuPicker",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 14,
+          "startColumn": 14,
+          "endLine": 18,
+          "endColumn": 5
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:18:28:CartProduct": {
+        "id": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "name": "CartProduct",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 18,
+          "startColumn": 28,
+          "endLine": 39,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:CArray": {
+        "id": "imsure:0:0:CArray",
+        "name": "CArray",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "CArray"
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:148:29:CartProducts": {
+        "id": "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+        "name": "CartProducts",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 148,
+          "startColumn": 29,
+          "endLine": 150,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Product.ts:7:24:Product": {
+        "id": "src/wesure/struct/Product.ts:7:24:Product",
+        "name": "Product",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 7,
+          "startColumn": 24,
+          "endLine": 41,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Product.ts:24:17:@anonymous": {
+        "id": "src/wesure/struct/Product.ts:24:17:@anonymous",
+        "name": "Product/stepQuantity",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 24,
+          "startColumn": 17,
+          "endLine": 27,
+          "endColumn": 5
+        }
+      },
+      "src/wesure/struct/Product.ts:149:25:Products": {
+        "id": "src/wesure/struct/Product.ts:149:25:Products",
+        "name": "Products",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 149,
+          "startColumn": 25,
+          "endLine": 151,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:18:12:Id": {
+        "id": "src/wesure/struct/Sku.ts:18:12:Id",
+        "name": "Id",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 18,
+          "startColumn": 12,
+          "endLine": 21,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:24:27:LabelValue": {
+        "id": "src/wesure/struct/Sku.ts:24:27:LabelValue",
+        "name": "LabelValue",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 24,
+          "startColumn": 27,
+          "endLine": 34,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:30:12:@anonymous": {
+        "id": "src/wesure/struct/Sku.ts:30:12:@anonymous",
+        "name": "LabelValue/pathSet",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 30,
+          "startColumn": 12,
+          "endLine": 33,
+          "endColumn": 5
+        }
+      },
+      "src/wesure/struct/Sku.ts:37:28:LabelValues": {
+        "id": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+        "name": "LabelValues",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 37,
+          "startColumn": 28,
+          "endLine": 39,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:42:22:Label": {
+        "id": "src/wesure/struct/Sku.ts:42:22:Label",
+        "name": "Label",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 42,
+          "startColumn": 22,
+          "endLine": 52,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:67:23:Labels": {
+        "id": "src/wesure/struct/Sku.ts:67:23:Labels",
+        "name": "Labels",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 67,
+          "startColumn": 23,
+          "endLine": 69,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:72:25:RefLabel": {
+        "id": "src/wesure/struct/Sku.ts:72:25:RefLabel",
+        "name": "RefLabel",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 72,
+          "startColumn": 25,
+          "endLine": 75,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:78:26:RefLabels": {
+        "id": "src/wesure/struct/Sku.ts:78:26:RefLabels",
+        "name": "RefLabels",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 78,
+          "startColumn": 26,
+          "endLine": 80,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:83:20:Sku": {
+        "id": "src/wesure/struct/Sku.ts:83:20:Sku",
+        "name": "Sku",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 83,
+          "startColumn": 20,
+          "endLine": 95,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:128:21:Skus": {
+        "id": "src/wesure/struct/Sku.ts:128:21:Skus",
+        "name": "Skus",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 128,
+          "startColumn": 21,
+          "endLine": 130,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/struct/Sku.ts:133:18:Selected": {
+        "id": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "name": "Selected",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 133,
+          "startColumn": 18,
+          "endLine": 144,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:object": {
+        "id": "imsure:0:0:object",
+        "name": "object",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "object"
+        }
+      },
+      "src/wesure/struct/Sku.ts:214:28:SkuSelector": {
+        "id": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "name": "SkuSelector",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 214,
+          "startColumn": 28,
+          "endLine": 224,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/bool.ts:3:23:bool_0": {
+        "id": "src/wesure/types/bool.ts:3:23:bool_0",
+        "name": "bool_0",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/bool.ts",
+          "startLine": 3,
+          "startColumn": 23,
+          "endLine": 6,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/bool.ts:8:23:bool_1": {
+        "id": "src/wesure/types/bool.ts:8:23:bool_1",
+        "name": "bool_1",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/bool.ts",
+          "startLine": 8,
+          "startColumn": 23,
+          "endLine": 12,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/money.ts:5:22:money": {
+        "id": "src/wesure/types/money.ts:5:22:money",
+        "name": "money",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 5,
+          "startColumn": 22,
+          "endLine": 23,
+          "endColumn": 3
+        }
+      },
+      "imsure:0:0:float64": {
+        "id": "imsure:0:0:float64",
+        "name": "float64",
+        "source": "external",
+        "externalInfo": {
+          "module": "imsure",
+          "originalName": "float64"
+        }
+      },
+      "src/wesure/types/money.ts:25:25:MulMoney": {
+        "id": "src/wesure/types/money.ts:25:25:MulMoney",
+        "name": "MulMoney",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 25,
+          "startColumn": 25,
+          "endLine": 34,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/money.ts:56:25:AddMoney": {
+        "id": "src/wesure/types/money.ts:56:25:AddMoney",
+        "name": "AddMoney",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 56,
+          "startColumn": 25,
+          "endLine": 64,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/money.ts:93:25:FmtMoney": {
+        "id": "src/wesure/types/money.ts:93:25:FmtMoney",
+        "name": "FmtMoney",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 93,
+          "startColumn": 25,
+          "endLine": 98,
+          "endColumn": 3
+        }
+      },
+      "src/wesure/types/string.ts:3:30:TrimmedString": {
+        "id": "src/wesure/types/string.ts:3:30:TrimmedString",
+        "name": "TrimmedString",
+        "source": "local",
+        "location": {
+          "filePath": "src/wesure/types/string.ts",
+          "startLine": 3,
+          "startColumn": 30,
+          "endLine": 6,
+          "endColumn": 3
+        }
+      }
+    },
+    "fileToTypes": {
+      "src/main.ts": ["src/main.ts:8:1:@anonymous"],
+      "src/wesure/basic/App.ts": ["src/wesure/basic/App.ts:7:21:Application"],
+      "src/wesure/basic/River.ts": ["src/wesure/basic/River.ts:5:22:River"],
+      "src/wesure/basic/Router.ts": ["src/wesure/basic/Router.ts:4:22:Route"],
+      "src/wesure/basic/Store.ts": [
+        "src/wesure/basic/Store.ts:3:25:UserInfo",
+        "src/wesure/basic/Store.ts:8:22:Store"
+      ],
+      "src/wesure/page/ExchangePage.ts": [
+        "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "src/wesure/page/ExchangePage.ts:19:10:@anonymous",
+        "src/wesure/page/ExchangePage.ts:26:20:Aggregator"
+      ],
+      "src/wesure/page/ProductsPage.ts": [
+        "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "src/wesure/page/ProductsPage.ts:14:14:@anonymous"
+      ],
+      "src/wesure/struct/CartProduct.ts": [
+        "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "src/wesure/struct/CartProduct.ts:148:29:CartProducts"
+      ],
+      "src/wesure/struct/Product.ts": [
+        "src/wesure/struct/Product.ts:7:24:Product",
+        "src/wesure/struct/Product.ts:24:17:@anonymous",
+        "src/wesure/struct/Product.ts:149:25:Products"
+      ],
+      "src/wesure/struct/Sku.ts": [
+        "src/wesure/struct/Sku.ts:18:12:Id",
+        "src/wesure/struct/Sku.ts:24:27:LabelValue",
+        "src/wesure/struct/Sku.ts:30:12:@anonymous",
+        "src/wesure/struct/Sku.ts:37:28:LabelValues",
+        "src/wesure/struct/Sku.ts:42:22:Label",
+        "src/wesure/struct/Sku.ts:67:23:Labels",
+        "src/wesure/struct/Sku.ts:72:25:RefLabel",
+        "src/wesure/struct/Sku.ts:78:26:RefLabels",
+        "src/wesure/struct/Sku.ts:83:20:Sku",
+        "src/wesure/struct/Sku.ts:128:21:Skus",
+        "src/wesure/struct/Sku.ts:133:18:Selected",
+        "src/wesure/struct/Sku.ts:214:28:SkuSelector"
+      ],
+      "src/wesure/types/bool.ts": [
+        "src/wesure/types/bool.ts:3:23:bool_0",
+        "src/wesure/types/bool.ts:8:23:bool_1"
+      ],
+      "src/wesure/types/money.ts": [
+        "src/wesure/types/money.ts:5:22:money",
+        "src/wesure/types/money.ts:25:25:MulMoney",
+        "src/wesure/types/money.ts:56:25:AddMoney",
+        "src/wesure/types/money.ts:93:25:FmtMoney"
+      ],
+      "src/wesure/types/string.ts": ["src/wesure/types/string.ts:3:30:TrimmedString"]
+    }
+  },
+  "ruledef": {
+    "ruleDefinitions": {
+      "src/wesure/page/ExchangePage.ts:33:1:diffAmount": {
+        "id": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "name": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+          "children": [
+            {
+              "fullPath": "item",
+              "name": "item",
+              "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+              "children": [
+                {
+                  "fullPath": "item.totalAmount",
+                  "name": "totalAmount",
+                  "typeId": "src/wesure/types/money.ts:5:22:money",
+                  "location": {
+                    "filePath": "src/wesure/page/ExchangePage.ts",
+                    "startLine": 38,
+                    "startColumn": 20,
+                    "endLine": 38,
+                    "endColumn": 24
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/page/ExchangePage.ts",
+                "startLine": 37,
+                "startColumn": 11,
+                "endLine": 39,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ExchangePage.ts",
+            "startLine": 36,
+            "startColumn": 3,
+            "endLine": 40,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "backRef.decreaseTotalAmount",
+            "fieldPathNodes": [
+              {
+                "name": "backRef",
+                "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage"
+              },
+              {
+                "name": "decreaseTotalAmount",
+                "typeId": "src/wesure/types/money.ts:93:25:FmtMoney"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 54,
+              "startColumn": 5,
+              "endLine": 54,
+              "endColumn": 66
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "backRef.increaseTotalAmount",
+            "fieldPathNodes": [
+              {
+                "name": "backRef",
+                "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage"
+              },
+              {
+                "name": "increaseTotalAmount",
+                "typeId": "src/wesure/types/money.ts:93:25:FmtMoney"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 55,
+              "startColumn": 5,
+              "endLine": 55,
+              "endColumn": 66
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "backRef.diffAmount",
+            "fieldPathNodes": [
+              {
+                "name": "backRef",
+                "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage"
+              },
+              {
+                "name": "diffAmount",
+                "typeId": "src/wesure/types/money.ts:93:25:FmtMoney"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:93:25:FmtMoney",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 64,
+              "startColumn": 5,
+              "endLine": 64,
+              "endColumn": 48
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "backRef.canDo",
+            "fieldPathNodes": [
+              {
+                "name": "backRef",
+                "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage"
+              },
+              {
+                "name": "canDo",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 74,
+              "startColumn": 5,
+              "endLine": 77,
+              "endColumn": 42
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 33,
+          "startColumn": 1,
+          "endLine": 79,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:82:1:quantity": {
+        "id": "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "name": "quantity",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+          "children": [
+            {
+              "fullPath": "item",
+              "name": "item",
+              "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+              "children": [
+                {
+                  "fullPath": "item.quantity",
+                  "name": "quantity",
+                  "typeId": "imsure:0:0:int32",
+                  "location": {
+                    "filePath": "src/wesure/page/ExchangePage.ts",
+                    "startLine": 87,
+                    "startColumn": 17,
+                    "endLine": 87,
+                    "endColumn": 21
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/page/ExchangePage.ts",
+                "startLine": 86,
+                "startColumn": 11,
+                "endLine": 88,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ExchangePage.ts",
+            "startLine": 85,
+            "startColumn": 3,
+            "endLine": 89,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "item.quantity",
+            "fieldPathNodes": [
+              {
+                "name": "item",
+                "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct"
+              },
+              {
+                "name": "quantity",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 145,
+              "startColumn": 23,
+              "endLine": 145,
+              "endColumn": 52
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "oldQuantity",
+            "fieldPathNodes": [
+              {
+                "name": "oldQuantity",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 147,
+              "startColumn": 7,
+              "endLine": 147,
+              "endColumn": 34
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 82,
+          "startColumn": 1,
+          "endLine": 150,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:153:1:productList": {
+        "id": "src/wesure/page/ExchangePage.ts:153:1:productList",
+        "name": "productList",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "targetTypeName": "ExchangePage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+          "children": [
+            {
+              "fullPath": "productList",
+              "name": "productList",
+              "typeId": "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+              "location": {
+                "filePath": "src/wesure/page/ExchangePage.ts",
+                "startLine": 157,
+                "startColumn": 18,
+                "endLine": 157,
+                "endColumn": 22
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ExchangePage.ts",
+            "startLine": 156,
+            "startColumn": 3,
+            "endLine": 158,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "input._aggregators",
+            "fieldPathNodes": [
+              {
+                "name": "input",
+                "typeId": "src/wesure/page/ExchangePage.ts:19:10:@anonymous"
+              },
+              {
+                "name": "_aggregators",
+                "typeId": "imsure:0:0:array"
+              }
+            ],
+            "typeId": "imsure:0:0:array",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 163,
+              "startColumn": 5,
+              "endLine": 168,
+              "endColumn": 6
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 153,
+          "startColumn": 1,
+          "endLine": 174,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:177:1:exchange": {
+        "id": "src/wesure/page/ExchangePage.ts:177:1:exchange",
+        "name": "exchange",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "targetTypeName": "ExchangePage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+          "children": [
+            {
+              "fullPath": "input",
+              "name": "input",
+              "typeId": "src/wesure/page/ExchangePage.ts:19:10:@anonymous",
+              "children": [
+                {
+                  "fullPath": "input.exchange",
+                  "name": "exchange",
+                  "typeId": "imsure:0:0:bool",
+                  "location": {
+                    "filePath": "src/wesure/page/ExchangePage.ts",
+                    "startLine": 182,
+                    "startColumn": 17,
+                    "endLine": 182,
+                    "endColumn": 21
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/page/ExchangePage.ts",
+                "startLine": 181,
+                "startColumn": 12,
+                "endLine": 183,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ExchangePage.ts",
+            "startLine": 180,
+            "startColumn": 3,
+            "endLine": 184,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [],
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 177,
+          "startColumn": 1,
+          "endLine": 201,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ExchangePage.ts:204:1:river": {
+        "id": "src/wesure/page/ExchangePage.ts:204:1:river",
+        "name": "river",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "targetTypeName": "ExchangePage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+          "children": [
+            {
+              "fullPath": "river",
+              "name": "river",
+              "typeId": "src/wesure/basic/River.ts:5:22:River",
+              "location": {
+                "filePath": "src/wesure/page/ExchangePage.ts",
+                "startLine": 208,
+                "startColumn": 12,
+                "endLine": 208,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ExchangePage.ts",
+            "startLine": 207,
+            "startColumn": 3,
+            "endLine": 209,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "productList",
+            "fieldPathNodes": [
+              {
+                "name": "productList",
+                "typeId": "src/wesure/struct/CartProduct.ts:148:29:CartProducts"
+              }
+            ],
+            "typeId": "src/wesure/struct/CartProduct.ts:148:29:CartProducts",
+            "location": {
+              "filePath": "src/wesure/page/ExchangePage.ts",
+              "startLine": 214,
+              "startColumn": 5,
+              "endLine": 214,
+              "endColumn": 58
+            },
+            "assignmentType": "asyncCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/page/ExchangePage.ts",
+          "startLine": 204,
+          "startColumn": 1,
+          "endLine": 216,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ProductsPage.ts:22:1:confirm": {
+        "id": "src/wesure/page/ProductsPage.ts:22:1:confirm",
+        "name": "confirm",
+        "targetTypeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "targetTypeName": "ProductsPage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+          "children": [
+            {
+              "fullPath": "skuPicker",
+              "name": "skuPicker",
+              "typeId": "src/wesure/page/ProductsPage.ts:14:14:@anonymous",
+              "children": [
+                {
+                  "fullPath": "skuPicker.confirm",
+                  "name": "confirm",
+                  "typeId": "imsure:0:0:bool",
+                  "location": {
+                    "filePath": "src/wesure/page/ProductsPage.ts",
+                    "startLine": 27,
+                    "startColumn": 16,
+                    "endLine": 27,
+                    "endColumn": 20
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/page/ProductsPage.ts",
+                "startLine": 26,
+                "startColumn": 16,
+                "endLine": 28,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ProductsPage.ts",
+            "startLine": 25,
+            "startColumn": 3,
+            "endLine": 29,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [],
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 22,
+          "startColumn": 1,
+          "endLine": 52,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/page/ProductsPage.ts:55:1:river": {
+        "id": "src/wesure/page/ProductsPage.ts:55:1:river",
+        "name": "river",
+        "targetTypeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "targetTypeName": "ProductsPage",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+          "children": [
+            {
+              "fullPath": "river",
+              "name": "river",
+              "typeId": "src/wesure/basic/River.ts:5:22:River",
+              "location": {
+                "filePath": "src/wesure/page/ProductsPage.ts",
+                "startLine": 59,
+                "startColumn": 12,
+                "endLine": 59,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/page/ProductsPage.ts",
+            "startLine": 58,
+            "startColumn": 3,
+            "endLine": 60,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "productList",
+            "fieldPathNodes": [
+              {
+                "name": "productList",
+                "typeId": "src/wesure/struct/Product.ts:149:25:Products"
+              }
+            ],
+            "typeId": "src/wesure/struct/Product.ts:149:25:Products",
+            "location": {
+              "filePath": "src/wesure/page/ProductsPage.ts",
+              "startLine": 65,
+              "startColumn": 5,
+              "endLine": 65,
+              "endColumn": 53
+            },
+            "assignmentType": "asyncCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/page/ProductsPage.ts",
+          "startLine": 55,
+          "startColumn": 1,
+          "endLine": 67,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:42:1:picture": {
+        "id": "src/wesure/struct/CartProduct.ts:42:1:picture",
+        "name": "picture",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+          "children": [
+            {
+              "fullPath": "product",
+              "name": "product",
+              "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+              "children": [
+                {
+                  "fullPath": "product.skuPicture",
+                  "name": "skuPicture",
+                  "typeId": "imsure:0:0:string",
+                  "location": {
+                    "filePath": "src/wesure/struct/CartProduct.ts",
+                    "startLine": 47,
+                    "startColumn": 19,
+                    "endLine": 47,
+                    "endColumn": 23
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 46,
+                "startColumn": 14,
+                "endLine": 48,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/CartProduct.ts",
+            "startLine": 45,
+            "startColumn": 3,
+            "endLine": 49,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "picture",
+            "fieldPathNodes": [
+              {
+                "name": "picture",
+                "typeId": "imsure:0:0:string"
+              }
+            ],
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 51,
+              "startColumn": 5,
+              "endLine": 51,
+              "endColumn": 43
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 42,
+          "startColumn": 1,
+          "endLine": 53,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity": {
+        "id": "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity",
+        "name": "canDecreaseQuantity",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+          "children": [
+            {
+              "fullPath": "product",
+              "name": "product",
+              "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+              "children": [
+                {
+                  "fullPath": "product.minQuantity",
+                  "name": "minQuantity",
+                  "typeId": "imsure:0:0:int32",
+                  "location": {
+                    "filePath": "src/wesure/struct/CartProduct.ts",
+                    "startLine": 61,
+                    "startColumn": 20,
+                    "endLine": 61,
+                    "endColumn": 24
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 60,
+                "startColumn": 14,
+                "endLine": 62,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/CartProduct.ts",
+            "startLine": 59,
+            "startColumn": 3,
+            "endLine": 63,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "canDecreaseQuantity",
+            "fieldPathNodes": [
+              {
+                "name": "canDecreaseQuantity",
+                "typeId": "src/wesure/types/bool.ts:3:23:bool_0"
+              }
+            ],
+            "typeId": "src/wesure/types/bool.ts:3:23:bool_0",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 65,
+              "startColumn": 5,
+              "endLine": 65,
+              "endColumn": 60
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 56,
+          "startColumn": 1,
+          "endLine": 67,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:70:1:totalAmount": {
+        "id": "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "name": "totalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+          "children": [
+            {
+              "fullPath": "product",
+              "name": "product",
+              "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+              "children": [
+                {
+                  "fullPath": "product.settlementPrice",
+                  "name": "settlementPrice",
+                  "typeId": "src/wesure/types/money.ts:5:22:money",
+                  "location": {
+                    "filePath": "src/wesure/struct/CartProduct.ts",
+                    "startLine": 76,
+                    "startColumn": 24,
+                    "endLine": 76,
+                    "endColumn": 28
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 75,
+                "startColumn": 14,
+                "endLine": 77,
+                "endColumn": 6
+              }
+            },
+            {
+              "fullPath": "quantity",
+              "name": "quantity",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 78,
+                "startColumn": 15,
+                "endLine": 78,
+                "endColumn": 19
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 74,
+                "startColumn": 5,
+                "endLine": 74,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/CartProduct.ts",
+            "startLine": 73,
+            "startColumn": 3,
+            "endLine": 79,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "totalAmount",
+            "fieldPathNodes": [
+              {
+                "name": "totalAmount",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 81,
+              "startColumn": 5,
+              "endLine": 84,
+              "endColumn": 14
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 70,
+          "startColumn": 1,
+          "endLine": 86,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount": {
+        "id": "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "name": "originalTotalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+          "children": [
+            {
+              "fullPath": "product",
+              "name": "product",
+              "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+              "children": [
+                {
+                  "fullPath": "product.skuOriginalPrice",
+                  "name": "skuOriginalPrice",
+                  "typeId": "src/wesure/types/money.ts:5:22:money",
+                  "location": {
+                    "filePath": "src/wesure/struct/CartProduct.ts",
+                    "startLine": 95,
+                    "startColumn": 25,
+                    "endLine": 95,
+                    "endColumn": 29
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 94,
+                "startColumn": 14,
+                "endLine": 96,
+                "endColumn": 6
+              }
+            },
+            {
+              "fullPath": "quantity",
+              "name": "quantity",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 97,
+                "startColumn": 15,
+                "endLine": 97,
+                "endColumn": 19
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 93,
+                "startColumn": 5,
+                "endLine": 93,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/CartProduct.ts",
+            "startLine": 92,
+            "startColumn": 3,
+            "endLine": 98,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "originalTotalAmount",
+            "fieldPathNodes": [
+              {
+                "name": "originalTotalAmount",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 100,
+              "startColumn": 5,
+              "endLine": 103,
+              "endColumn": 14
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 89,
+          "startColumn": 1,
+          "endLine": 105,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/CartProduct.ts:108:1:quantity": {
+        "id": "src/wesure/struct/CartProduct.ts:108:1:quantity",
+        "name": "quantity",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+          "children": [
+            {
+              "fullPath": "quantity",
+              "name": "quantity",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/wesure/struct/CartProduct.ts",
+                "startLine": 112,
+                "startColumn": 15,
+                "endLine": 112,
+                "endColumn": 19
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/CartProduct.ts",
+            "startLine": 111,
+            "startColumn": 3,
+            "endLine": 113,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "quantity",
+            "fieldPathNodes": [
+              {
+                "name": "quantity",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/CartProduct.ts",
+              "startLine": 142,
+              "startColumn": 23,
+              "endLine": 142,
+              "endColumn": 47
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/CartProduct.ts",
+          "startLine": 108,
+          "startColumn": 1,
+          "endLine": 145,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Product.ts:44:1:displayPrice": {
+        "id": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "name": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+          "children": [
+            {
+              "fullPath": "price",
+              "name": "price",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 49,
+                "startColumn": 12,
+                "endLine": 49,
+                "endColumn": 16
+              }
+            },
+            {
+              "fullPath": "originalPrice",
+              "name": "originalPrice",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 50,
+                "startColumn": 20,
+                "endLine": 50,
+                "endColumn": 24
+              }
+            },
+            {
+              "fullPath": "useOriginalPrice",
+              "name": "useOriginalPrice",
+              "typeId": "imsure:0:0:bool",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 51,
+                "startColumn": 23,
+                "endLine": 51,
+                "endColumn": 27
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 48,
+                "startColumn": 5,
+                "endLine": 48,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Product.ts",
+            "startLine": 47,
+            "startColumn": 3,
+            "endLine": 52,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "displayPrice",
+            "fieldPathNodes": [
+              {
+                "name": "displayPrice",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 56,
+              "startColumn": 5,
+              "endLine": 56,
+              "endColumn": 100
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "hasOriginalPrice",
+            "fieldPathNodes": [
+              {
+                "name": "hasOriginalPrice",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 67,
+              "startColumn": 7,
+              "endLine": 67,
+              "endColumn": 47
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "hasOriginalPrice",
+            "fieldPathNodes": [
+              {
+                "name": "hasOriginalPrice",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 69,
+              "startColumn": 7,
+              "endLine": 69,
+              "endColumn": 36
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "originalPrice",
+            "fieldPathNodes": [
+              {
+                "name": "originalPrice",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 72,
+              "startColumn": 25,
+              "endLine": 72,
+              "endColumn": 63
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 44,
+          "startColumn": 1,
+          "endLine": 76,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Product.ts:79:1:skuPrice": {
+        "id": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "name": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+          "children": [
+            {
+              "fullPath": "useOriginalPrice",
+              "name": "useOriginalPrice",
+              "typeId": "imsure:0:0:bool",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 84,
+                "startColumn": 23,
+                "endLine": 84,
+                "endColumn": 27
+              }
+            },
+            {
+              "fullPath": "skuSelector",
+              "name": "skuSelector",
+              "typeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+              "children": [
+                {
+                  "fullPath": "skuSelector.selected",
+                  "name": "selected",
+                  "typeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+                  "children": [
+                    {
+                      "fullPath": "skuSelector.selected.sku",
+                      "name": "sku",
+                      "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+                      "location": {
+                        "filePath": "src/wesure/struct/Product.ts",
+                        "startLine": 87,
+                        "startColumn": 14,
+                        "endLine": 87,
+                        "endColumn": 18
+                      }
+                    }
+                  ],
+                  "location": {
+                    "filePath": "src/wesure/struct/Product.ts",
+                    "startLine": 86,
+                    "startColumn": 17,
+                    "endLine": 88,
+                    "endColumn": 8
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 85,
+                "startColumn": 18,
+                "endLine": 89,
+                "endColumn": 6
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 83,
+                "startColumn": 5,
+                "endLine": 83,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Product.ts",
+            "startLine": 82,
+            "startColumn": 3,
+            "endLine": 90,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "skuPrice",
+            "fieldPathNodes": [
+              {
+                "name": "skuPrice",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 99,
+              "startColumn": 5,
+              "endLine": 103,
+              "endColumn": 26
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "hasSkuOriginalPrice",
+            "fieldPathNodes": [
+              {
+                "name": "hasSkuOriginalPrice",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 113,
+              "startColumn": 5,
+              "endLine": 119,
+              "endColumn": 22
+            },
+            "assignmentType": "methodCall"
+          },
+          {
+            "fullPath": "skuOriginalPrice",
+            "fieldPathNodes": [
+              {
+                "name": "skuOriginalPrice",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 122,
+              "startColumn": 5,
+              "endLine": 122,
+              "endColumn": 88
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "skuStock",
+            "fieldPathNodes": [
+              {
+                "name": "skuStock",
+                "typeId": "imsure:0:0:int32"
+              }
+            ],
+            "typeId": "imsure:0:0:int32",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 125,
+              "startColumn": 5,
+              "endLine": 125,
+              "endColumn": 49
+            },
+            "assignmentType": "direct"
+          },
+          {
+            "fullPath": "skuPicture",
+            "fieldPathNodes": [
+              {
+                "name": "skuPicture",
+                "typeId": "imsure:0:0:string"
+              }
+            ],
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 126,
+              "startColumn": 5,
+              "endLine": 126,
+              "endColumn": 59
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 79,
+          "startColumn": 1,
+          "endLine": 128,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Product.ts:131:1:settlementPrice": {
+        "id": "src/wesure/struct/Product.ts:131:1:settlementPrice",
+        "name": "settlementPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Product.ts:7:24:Product",
+          "children": [
+            {
+              "fullPath": "skuPrice",
+              "name": "skuPrice",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 136,
+                "startColumn": 15,
+                "endLine": 136,
+                "endColumn": 19
+              }
+            },
+            {
+              "fullPath": "discountAmount",
+              "name": "discountAmount",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 137,
+                "startColumn": 21,
+                "endLine": 137,
+                "endColumn": 25
+              }
+            }
+          ],
+          "metaSymbols": [
+            {
+              "name": "@or",
+              "location": {
+                "filePath": "src/wesure/struct/Product.ts",
+                "startLine": 135,
+                "startColumn": 5,
+                "endLine": 135,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Product.ts",
+            "startLine": 134,
+            "startColumn": 3,
+            "endLine": 138,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "settlementPrice",
+            "fieldPathNodes": [
+              {
+                "name": "settlementPrice",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/struct/Product.ts",
+              "startLine": 144,
+              "startColumn": 5,
+              "endLine": 144,
+              "endColumn": 50
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Product.ts",
+          "startLine": 131,
+          "startColumn": 1,
+          "endLine": 146,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:55:1:enabled": {
+        "id": "src/wesure/struct/Sku.ts:55:1:enabled",
+        "name": "enabled",
+        "targetTypeId": "src/wesure/struct/Sku.ts:42:22:Label",
+        "targetTypeName": "Label",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:42:22:Label",
+          "children": [
+            {
+              "fullPath": "value",
+              "name": "value",
+              "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 59,
+                "startColumn": 12,
+                "endLine": 59,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 58,
+            "startColumn": 3,
+            "endLine": 60,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "enabled",
+            "fieldPathNodes": [
+              {
+                "name": "enabled",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 62,
+              "startColumn": 5,
+              "endLine": 62,
+              "endColumn": 39
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 55,
+          "startColumn": 1,
+          "endLine": 64,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:98:1:input": {
+        "id": "src/wesure/struct/Sku.ts:98:1:input",
+        "name": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+        "targetTypeName": "Sku",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+          "children": [
+            {
+              "fullPath": "input",
+              "name": "input",
+              "typeId": "imsure:0:0:unknown",
+              "metaSymbols": [
+                {
+                  "name": "@notnil",
+                  "location": {
+                    "filePath": "src/wesure/struct/Sku.ts",
+                    "startLine": 103,
+                    "startColumn": 7,
+                    "endLine": 103,
+                    "endColumn": 22
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 102,
+                "startColumn": 12,
+                "endLine": 104,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 101,
+            "startColumn": 3,
+            "endLine": 105,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "*",
+            "fieldPathNodes": [
+              {
+                "name": "*",
+                "typeId": "src/wesure/struct/Sku.ts:83:20:Sku"
+              }
+            ],
+            "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 109,
+              "startColumn": 7,
+              "endLine": 121,
+              "endColumn": 9
+            },
+            "assignmentType": "methodCall",
+            "isAllFields": true
+          },
+          {
+            "fullPath": "input",
+            "fieldPathNodes": [
+              {
+                "name": "input",
+                "typeId": "imsure:0:0:unknown"
+              }
+            ],
+            "typeId": "imsure:0:0:unknown",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 122,
+              "startColumn": 7,
+              "endLine": 122,
+              "endColumn": 47
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 98,
+          "startColumn": 1,
+          "endLine": 125,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:147:1:selected": {
+        "id": "src/wesure/struct/Sku.ts:147:1:selected",
+        "name": "selected",
+        "targetTypeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "targetTypeName": "Selected",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+          "children": [
+            {
+              "fullPath": "index",
+              "name": "index",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 151,
+                "startColumn": 12,
+                "endLine": 151,
+                "endColumn": 16
+              }
+            },
+            {
+              "fullPath": "value",
+              "name": "value",
+              "typeId": "src/wesure/struct/Sku.ts:24:27:LabelValue",
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 152,
+                "startColumn": 12,
+                "endLine": 152,
+                "endColumn": 16
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 150,
+            "startColumn": 3,
+            "endLine": 153,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "value.checked",
+            "fieldPathNodes": [
+              {
+                "name": "value",
+                "typeId": "src/wesure/struct/Sku.ts:24:27:LabelValue"
+              },
+              {
+                "name": "checked",
+                "typeId": "imsure:0:0:bool"
+              }
+            ],
+            "typeId": "imsure:0:0:bool",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 164,
+              "startColumn": 7,
+              "endLine": 164,
+              "endColumn": 27
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 147,
+          "startColumn": 1,
+          "endLine": 170,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:173:1:labels": {
+        "id": "src/wesure/struct/Sku.ts:173:1:labels",
+        "name": "labels",
+        "targetTypeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "targetTypeName": "Selected",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+          "children": [
+            {
+              "fullPath": "sku",
+              "name": "sku",
+              "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 177,
+                "startColumn": 10,
+                "endLine": 177,
+                "endColumn": 14
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 176,
+            "startColumn": 3,
+            "endLine": 178,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "labels",
+            "fieldPathNodes": [
+              {
+                "name": "labels",
+                "typeId": "imsure:0:0:string"
+              }
+            ],
+            "typeId": "imsure:0:0:string",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 187,
+              "startColumn": 5,
+              "endLine": 187,
+              "endColumn": 36
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 173,
+          "startColumn": 1,
+          "endLine": 189,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:227:1:input": {
+        "id": "src/wesure/struct/Sku.ts:227:1:input",
+        "name": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+          "children": [
+            {
+              "fullPath": "input",
+              "name": "input",
+              "typeId": "imsure:0:0:unknown",
+              "metaSymbols": [
+                {
+                  "name": "@notnil",
+                  "location": {
+                    "filePath": "src/wesure/struct/Sku.ts",
+                    "startLine": 232,
+                    "startColumn": 7,
+                    "endLine": 232,
+                    "endColumn": 22
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 231,
+                "startColumn": 12,
+                "endLine": 233,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 230,
+            "startColumn": 3,
+            "endLine": 234,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "skus",
+            "fieldPathNodes": [
+              {
+                "name": "skus",
+                "typeId": "src/wesure/struct/Sku.ts:128:21:Skus"
+              }
+            ],
+            "typeId": "src/wesure/struct/Sku.ts:128:21:Skus",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 262,
+              "startColumn": 5,
+              "endLine": 288,
+              "endColumn": 9
+            },
+            "assignmentType": "methodCall"
+          },
+          {
+            "fullPath": "labels",
+            "fieldPathNodes": [
+              {
+                "name": "labels",
+                "typeId": "src/wesure/struct/Sku.ts:67:23:Labels"
+              }
+            ],
+            "typeId": "src/wesure/struct/Sku.ts:67:23:Labels",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 291,
+              "startColumn": 5,
+              "endLine": 293,
+              "endColumn": 6
+            },
+            "assignmentType": "methodCall"
+          },
+          {
+            "fullPath": "selected.values",
+            "fieldPathNodes": [
+              {
+                "name": "selected",
+                "typeId": "src/wesure/struct/Sku.ts:133:18:Selected"
+              },
+              {
+                "name": "values",
+                "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues"
+              }
+            ],
+            "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 296,
+              "startColumn": 5,
+              "endLine": 296,
+              "endColumn": 48
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 227,
+          "startColumn": 1,
+          "endLine": 298,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/struct/Sku.ts:301:1:selectedSku": {
+        "id": "src/wesure/struct/Sku.ts:301:1:selectedSku",
+        "name": "selectedSku",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+          "children": [
+            {
+              "fullPath": "selected",
+              "name": "selected",
+              "typeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+              "children": [
+                {
+                  "fullPath": "selected.values",
+                  "name": "values",
+                  "typeId": "src/wesure/struct/Sku.ts:37:28:LabelValues",
+                  "location": {
+                    "filePath": "src/wesure/struct/Sku.ts",
+                    "startLine": 306,
+                    "startColumn": 15,
+                    "endLine": 306,
+                    "endColumn": 19
+                  }
+                }
+              ],
+              "location": {
+                "filePath": "src/wesure/struct/Sku.ts",
+                "startLine": 305,
+                "startColumn": 15,
+                "endLine": 307,
+                "endColumn": 6
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/struct/Sku.ts",
+            "startLine": 304,
+            "startColumn": 3,
+            "endLine": 308,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "selected.sku",
+            "fieldPathNodes": [
+              {
+                "name": "selected",
+                "typeId": "src/wesure/struct/Sku.ts:133:18:Selected"
+              },
+              {
+                "name": "sku",
+                "typeId": "src/wesure/struct/Sku.ts:83:20:Sku"
+              }
+            ],
+            "typeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 319,
+              "startColumn": 5,
+              "endLine": 319,
+              "endColumn": 78
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/struct/Sku.ts",
+          "startLine": 301,
+          "startColumn": 1,
+          "endLine": 321,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/types/money.ts:36:1:result": {
+        "id": "src/wesure/types/money.ts:36:1:result",
+        "name": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/types/money.ts:25:25:MulMoney",
+          "children": [
+            {
+              "fullPath": "money",
+              "name": "money",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/types/money.ts",
+                "startLine": 40,
+                "startColumn": 12,
+                "endLine": 40,
+                "endColumn": 16
+              }
+            },
+            {
+              "fullPath": "num",
+              "name": "num",
+              "typeId": "imsure:0:0:int32",
+              "location": {
+                "filePath": "src/wesure/types/money.ts",
+                "startLine": 41,
+                "startColumn": 10,
+                "endLine": 41,
+                "endColumn": 14
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/types/money.ts",
+            "startLine": 39,
+            "startColumn": 3,
+            "endLine": 42,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "resultNumber",
+            "fieldPathNodes": [
+              {
+                "name": "resultNumber",
+                "typeId": "imsure:0:0:float64"
+              }
+            ],
+            "typeId": "imsure:0:0:float64",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 45,
+              "startColumn": 7,
+              "endLine": 45,
+              "endColumn": 79
+            },
+            "assignmentType": "methodCall"
+          },
+          {
+            "fullPath": "result",
+            "fieldPathNodes": [
+              {
+                "name": "result",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 46,
+              "startColumn": 7,
+              "endLine": 49,
+              "endColumn": 36
+            },
+            "assignmentType": "methodCall"
+          },
+          {
+            "fullPath": "result",
+            "fieldPathNodes": [
+              {
+                "name": "result",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 51,
+              "startColumn": 7,
+              "endLine": 51,
+              "endColumn": 27
+            },
+            "assignmentType": "direct"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 36,
+          "startColumn": 1,
+          "endLine": 54,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/types/money.ts:66:1:add": {
+        "id": "src/wesure/types/money.ts:66:1:add",
+        "name": "add",
+        "targetTypeId": "src/wesure/types/money.ts:56:25:AddMoney",
+        "targetTypeName": "AddMoney",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/types/money.ts:56:25:AddMoney",
+          "children": [
+            {
+              "fullPath": "add",
+              "name": "add",
+              "typeId": "src/wesure/types/money.ts:5:22:money",
+              "location": {
+                "filePath": "src/wesure/types/money.ts",
+                "startLine": 70,
+                "startColumn": 10,
+                "endLine": 70,
+                "endColumn": 14
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/types/money.ts",
+            "startLine": 69,
+            "startColumn": 3,
+            "endLine": 71,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "resultNumber",
+            "fieldPathNodes": [
+              {
+                "name": "resultNumber",
+                "typeId": "imsure:0:0:float64"
+              }
+            ],
+            "typeId": "imsure:0:0:float64",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 73,
+              "startColumn": 5,
+              "endLine": 73,
+              "endColumn": 65
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 66,
+          "startColumn": 1,
+          "endLine": 75,
+          "endColumn": 2
+        }
+      },
+      "src/wesure/types/money.ts:77:1:result": {
+        "id": "src/wesure/types/money.ts:77:1:result",
+        "name": "result",
+        "targetTypeId": "src/wesure/types/money.ts:56:25:AddMoney",
+        "targetTypeName": "AddMoney",
+        "observedFieldTree": {
+          "fullPath": "",
+          "name": "",
+          "typeId": "src/wesure/types/money.ts:56:25:AddMoney",
+          "children": [
+            {
+              "fullPath": "resultNumber",
+              "name": "resultNumber",
+              "typeId": "imsure:0:0:float64",
+              "location": {
+                "filePath": "src/wesure/types/money.ts",
+                "startLine": 81,
+                "startColumn": 19,
+                "endLine": 81,
+                "endColumn": 23
+              }
+            }
+          ],
+          "location": {
+            "filePath": "src/wesure/types/money.ts",
+            "startLine": 80,
+            "startColumn": 3,
+            "endLine": 82,
+            "endColumn": 4
+          }
+        },
+        "assignedFields": [
+          {
+            "fullPath": "result",
+            "fieldPathNodes": [
+              {
+                "name": "result",
+                "typeId": "src/wesure/types/money.ts:5:22:money"
+              }
+            ],
+            "typeId": "src/wesure/types/money.ts:5:22:money",
+            "location": {
+              "filePath": "src/wesure/types/money.ts",
+              "startLine": 84,
+              "startColumn": 5,
+              "endLine": 87,
+              "endColumn": 34
+            },
+            "assignmentType": "methodCall"
+          }
+        ],
+        "location": {
+          "filePath": "src/wesure/types/money.ts",
+          "startLine": 77,
+          "startColumn": 1,
+          "endLine": 89,
+          "endColumn": 2
+        }
+      }
+    },
+    "fieldDependencies": [
+      {
+        "observedField": "item",
+        "affectedField": "backRef.decreaseTotalAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.totalAmount",
+        "affectedField": "backRef.decreaseTotalAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "item",
+        "affectedField": "backRef.increaseTotalAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.totalAmount",
+        "affectedField": "backRef.increaseTotalAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "item",
+        "affectedField": "backRef.diffAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.totalAmount",
+        "affectedField": "backRef.diffAmount",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "item",
+        "affectedField": "backRef.canDo",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.totalAmount",
+        "affectedField": "backRef.canDo",
+        "ruleId": "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "ruleName": "diffAmount",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "item",
+        "affectedField": "item.quantity",
+        "ruleId": "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "ruleName": "quantity",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.quantity",
+        "affectedField": "item.quantity",
+        "ruleId": "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "ruleName": "quantity",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "item",
+        "affectedField": "oldQuantity",
+        "ruleId": "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "ruleName": "quantity",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator"
+      },
+      {
+        "observedField": "item.quantity",
+        "affectedField": "oldQuantity",
+        "ruleId": "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "ruleName": "quantity",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:26:20:Aggregator",
+        "targetTypeName": "Aggregator",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "productList",
+        "affectedField": "input._aggregators",
+        "ruleId": "src/wesure/page/ExchangePage.ts:153:1:productList",
+        "ruleName": "productList",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "targetTypeName": "ExchangePage",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "river",
+        "affectedField": "productList",
+        "ruleId": "src/wesure/page/ExchangePage.ts:204:1:river",
+        "ruleName": "river",
+        "targetTypeId": "src/wesure/page/ExchangePage.ts:12:29:ExchangePage",
+        "targetTypeName": "ExchangePage",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "river",
+        "affectedField": "productList",
+        "ruleId": "src/wesure/page/ProductsPage.ts:55:1:river",
+        "ruleName": "river",
+        "targetTypeId": "src/wesure/page/ProductsPage.ts:11:29:ProductsPage",
+        "targetTypeName": "ProductsPage",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "product",
+        "affectedField": "picture",
+        "ruleId": "src/wesure/struct/CartProduct.ts:42:1:picture",
+        "ruleName": "picture",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct"
+      },
+      {
+        "observedField": "product.skuPicture",
+        "affectedField": "picture",
+        "ruleId": "src/wesure/struct/CartProduct.ts:42:1:picture",
+        "ruleName": "picture",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "product",
+        "affectedField": "canDecreaseQuantity",
+        "ruleId": "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity",
+        "ruleName": "canDecreaseQuantity",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct"
+      },
+      {
+        "observedField": "product.minQuantity",
+        "affectedField": "canDecreaseQuantity",
+        "ruleId": "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity",
+        "ruleName": "canDecreaseQuantity",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "product",
+        "affectedField": "totalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "ruleName": "totalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct"
+      },
+      {
+        "observedField": "product.settlementPrice",
+        "affectedField": "totalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "ruleName": "totalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "quantity",
+        "affectedField": "totalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "ruleName": "totalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "product",
+        "affectedField": "originalTotalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "ruleName": "originalTotalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct"
+      },
+      {
+        "observedField": "product.skuOriginalPrice",
+        "affectedField": "originalTotalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "ruleName": "originalTotalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "quantity",
+        "affectedField": "originalTotalAmount",
+        "ruleId": "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "ruleName": "originalTotalAmount",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "quantity",
+        "affectedField": "quantity",
+        "ruleId": "src/wesure/struct/CartProduct.ts:108:1:quantity",
+        "ruleName": "quantity",
+        "targetTypeId": "src/wesure/struct/CartProduct.ts:18:28:CartProduct",
+        "targetTypeName": "CartProduct",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "price",
+        "affectedField": "displayPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "originalPrice",
+        "affectedField": "displayPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "displayPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "price",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "originalPrice",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "price",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "originalPrice",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "hasOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "price",
+        "affectedField": "originalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "originalPrice",
+        "affectedField": "originalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "originalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "ruleName": "displayPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "skuPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuSelector",
+        "affectedField": "skuPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected",
+        "affectedField": "skuPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected.sku",
+        "affectedField": "skuPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "hasSkuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuSelector",
+        "affectedField": "hasSkuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected",
+        "affectedField": "hasSkuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected.sku",
+        "affectedField": "hasSkuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "skuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuSelector",
+        "affectedField": "skuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected",
+        "affectedField": "skuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected.sku",
+        "affectedField": "skuOriginalPrice",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "skuStock",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuSelector",
+        "affectedField": "skuStock",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected",
+        "affectedField": "skuStock",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected.sku",
+        "affectedField": "skuStock",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "useOriginalPrice",
+        "affectedField": "skuPicture",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuSelector",
+        "affectedField": "skuPicture",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected",
+        "affectedField": "skuPicture",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product"
+      },
+      {
+        "observedField": "skuSelector.selected.sku",
+        "affectedField": "skuPicture",
+        "ruleId": "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "ruleName": "skuPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "skuPrice",
+        "affectedField": "settlementPrice",
+        "ruleId": "src/wesure/struct/Product.ts:131:1:settlementPrice",
+        "ruleName": "settlementPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "discountAmount",
+        "affectedField": "settlementPrice",
+        "ruleId": "src/wesure/struct/Product.ts:131:1:settlementPrice",
+        "ruleName": "settlementPrice",
+        "targetTypeId": "src/wesure/struct/Product.ts:7:24:Product",
+        "targetTypeName": "Product",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "value",
+        "affectedField": "enabled",
+        "ruleId": "src/wesure/struct/Sku.ts:55:1:enabled",
+        "ruleName": "enabled",
+        "targetTypeId": "src/wesure/struct/Sku.ts:42:22:Label",
+        "targetTypeName": "Label",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "input",
+        "affectedField": "*",
+        "ruleId": "src/wesure/struct/Sku.ts:98:1:input",
+        "ruleName": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+        "targetTypeName": "Sku",
+        "metaSymbols": [
+          {
+            "name": "@notnil",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 103,
+              "startColumn": 7,
+              "endLine": 103,
+              "endColumn": 22
+            }
+          }
+        ],
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "input",
+        "affectedField": "input",
+        "ruleId": "src/wesure/struct/Sku.ts:98:1:input",
+        "ruleName": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:83:20:Sku",
+        "targetTypeName": "Sku",
+        "metaSymbols": [
+          {
+            "name": "@notnil",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 103,
+              "startColumn": 7,
+              "endLine": 103,
+              "endColumn": 22
+            }
+          }
+        ],
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "index",
+        "affectedField": "value.checked",
+        "ruleId": "src/wesure/struct/Sku.ts:147:1:selected",
+        "ruleName": "selected",
+        "targetTypeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "targetTypeName": "Selected",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "value",
+        "affectedField": "value.checked",
+        "ruleId": "src/wesure/struct/Sku.ts:147:1:selected",
+        "ruleName": "selected",
+        "targetTypeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "targetTypeName": "Selected",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "sku",
+        "affectedField": "labels",
+        "ruleId": "src/wesure/struct/Sku.ts:173:1:labels",
+        "ruleName": "labels",
+        "targetTypeId": "src/wesure/struct/Sku.ts:133:18:Selected",
+        "targetTypeName": "Selected",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "input",
+        "affectedField": "skus",
+        "ruleId": "src/wesure/struct/Sku.ts:227:1:input",
+        "ruleName": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "metaSymbols": [
+          {
+            "name": "@notnil",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 232,
+              "startColumn": 7,
+              "endLine": 232,
+              "endColumn": 22
+            }
+          }
+        ],
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "input",
+        "affectedField": "labels",
+        "ruleId": "src/wesure/struct/Sku.ts:227:1:input",
+        "ruleName": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "metaSymbols": [
+          {
+            "name": "@notnil",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 232,
+              "startColumn": 7,
+              "endLine": 232,
+              "endColumn": 22
+            }
+          }
+        ],
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "input",
+        "affectedField": "selected.values",
+        "ruleId": "src/wesure/struct/Sku.ts:227:1:input",
+        "ruleName": "input",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "metaSymbols": [
+          {
+            "name": "@notnil",
+            "location": {
+              "filePath": "src/wesure/struct/Sku.ts",
+              "startLine": 232,
+              "startColumn": 7,
+              "endLine": 232,
+              "endColumn": 22
+            }
+          }
+        ],
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "selected",
+        "affectedField": "selected.sku",
+        "ruleId": "src/wesure/struct/Sku.ts:301:1:selectedSku",
+        "ruleName": "selectedSku",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector"
+      },
+      {
+        "observedField": "selected.values",
+        "affectedField": "selected.sku",
+        "ruleId": "src/wesure/struct/Sku.ts:301:1:selectedSku",
+        "ruleName": "selectedSku",
+        "targetTypeId": "src/wesure/struct/Sku.ts:214:28:SkuSelector",
+        "targetTypeName": "SkuSelector",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "money",
+        "affectedField": "resultNumber",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "num",
+        "affectedField": "resultNumber",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "money",
+        "affectedField": "result",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "num",
+        "affectedField": "result",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "money",
+        "affectedField": "result",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "num",
+        "affectedField": "result",
+        "ruleId": "src/wesure/types/money.ts:36:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:25:25:MulMoney",
+        "targetTypeName": "MulMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "add",
+        "affectedField": "resultNumber",
+        "ruleId": "src/wesure/types/money.ts:66:1:add",
+        "ruleName": "add",
+        "targetTypeId": "src/wesure/types/money.ts:56:25:AddMoney",
+        "targetTypeName": "AddMoney",
+        "observedFieldIsLeaf": true
+      },
+      {
+        "observedField": "resultNumber",
+        "affectedField": "result",
+        "ruleId": "src/wesure/types/money.ts:77:1:result",
+        "ruleName": "result",
+        "targetTypeId": "src/wesure/types/money.ts:56:25:AddMoney",
+        "targetTypeName": "AddMoney",
+        "observedFieldIsLeaf": true
+      }
+    ],
+    "typeToRules": {
+      "src/wesure/page/ExchangePage.ts:26:20:Aggregator": [
+        "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "src/wesure/page/ExchangePage.ts:82:1:quantity"
+      ],
+      "src/wesure/page/ExchangePage.ts:12:29:ExchangePage": [
+        "src/wesure/page/ExchangePage.ts:153:1:productList",
+        "src/wesure/page/ExchangePage.ts:177:1:exchange",
+        "src/wesure/page/ExchangePage.ts:204:1:river"
+      ],
+      "src/wesure/page/ProductsPage.ts:11:29:ProductsPage": [
+        "src/wesure/page/ProductsPage.ts:22:1:confirm",
+        "src/wesure/page/ProductsPage.ts:55:1:river"
+      ],
+      "src/wesure/struct/CartProduct.ts:18:28:CartProduct": [
+        "src/wesure/struct/CartProduct.ts:42:1:picture",
+        "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity",
+        "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "src/wesure/struct/CartProduct.ts:108:1:quantity"
+      ],
+      "src/wesure/struct/Product.ts:7:24:Product": [
+        "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "src/wesure/struct/Product.ts:131:1:settlementPrice"
+      ],
+      "src/wesure/struct/Sku.ts:42:22:Label": ["src/wesure/struct/Sku.ts:55:1:enabled"],
+      "src/wesure/struct/Sku.ts:83:20:Sku": ["src/wesure/struct/Sku.ts:98:1:input"],
+      "src/wesure/struct/Sku.ts:133:18:Selected": [
+        "src/wesure/struct/Sku.ts:147:1:selected",
+        "src/wesure/struct/Sku.ts:173:1:labels"
+      ],
+      "src/wesure/struct/Sku.ts:214:28:SkuSelector": [
+        "src/wesure/struct/Sku.ts:227:1:input",
+        "src/wesure/struct/Sku.ts:301:1:selectedSku"
+      ],
+      "src/wesure/types/money.ts:25:25:MulMoney": ["src/wesure/types/money.ts:36:1:result"],
+      "src/wesure/types/money.ts:56:25:AddMoney": [
+        "src/wesure/types/money.ts:66:1:add",
+        "src/wesure/types/money.ts:77:1:result"
+      ]
+    },
+    "fileToRules": {
+      "src/wesure/page/ExchangePage.ts": [
+        "src/wesure/page/ExchangePage.ts:33:1:diffAmount",
+        "src/wesure/page/ExchangePage.ts:82:1:quantity",
+        "src/wesure/page/ExchangePage.ts:153:1:productList",
+        "src/wesure/page/ExchangePage.ts:177:1:exchange",
+        "src/wesure/page/ExchangePage.ts:204:1:river"
+      ],
+      "src/wesure/page/ProductsPage.ts": [
+        "src/wesure/page/ProductsPage.ts:22:1:confirm",
+        "src/wesure/page/ProductsPage.ts:55:1:river"
+      ],
+      "src/wesure/struct/CartProduct.ts": [
+        "src/wesure/struct/CartProduct.ts:42:1:picture",
+        "src/wesure/struct/CartProduct.ts:56:1:canDecreaseQuantity",
+        "src/wesure/struct/CartProduct.ts:70:1:totalAmount",
+        "src/wesure/struct/CartProduct.ts:89:1:originalTotalAmount",
+        "src/wesure/struct/CartProduct.ts:108:1:quantity"
+      ],
+      "src/wesure/struct/Product.ts": [
+        "src/wesure/struct/Product.ts:44:1:displayPrice",
+        "src/wesure/struct/Product.ts:79:1:skuPrice",
+        "src/wesure/struct/Product.ts:131:1:settlementPrice"
+      ],
+      "src/wesure/struct/Sku.ts": [
+        "src/wesure/struct/Sku.ts:55:1:enabled",
+        "src/wesure/struct/Sku.ts:98:1:input",
+        "src/wesure/struct/Sku.ts:147:1:selected",
+        "src/wesure/struct/Sku.ts:173:1:labels",
+        "src/wesure/struct/Sku.ts:227:1:input",
+        "src/wesure/struct/Sku.ts:301:1:selectedSku"
+      ],
+      "src/wesure/types/money.ts": [
+        "src/wesure/types/money.ts:36:1:result",
+        "src/wesure/types/money.ts:66:1:add",
+        "src/wesure/types/money.ts:77:1:result"
+      ]
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "sourceFiles": [
+      "src/api/product.ts",
+      "src/main.ts",
+      "src/router/index.ts",
+      "src/wesure/basic/App.ts",
+      "src/wesure/basic/River.ts",
+      "src/wesure/basic/Router.ts",
+      "src/wesure/basic/Store.ts",
+      "src/wesure/basic/utils.ts",
+      "src/wesure/page/ExchangePage.ts",
+      "src/wesure/page/ProductsPage.ts",
+      "src/wesure/struct/CartProduct.ts",
+      "src/wesure/struct/Product.ts",
+      "src/wesure/struct/Sku.ts",
+      "src/wesure/types/bool.ts",
+      "src/wesure/types/money.ts",
+      "src/wesure/types/string.ts"
+    ]
+  }
+}
